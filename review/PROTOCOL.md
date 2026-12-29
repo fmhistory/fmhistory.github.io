@@ -108,5 +108,6 @@ python review/scripts/04_validate.py      # consistency of milestones, BibTeX an
 python review/scripts/05_audit.py <workdir>/corpus.jsonl   # coverage, main path, support of links, stories
 python review/scripts/06_article_figure.py <article>/images/stories.tex   # figure of the stories
 python review/scripts/07_communities.py <workdir>/corpus.jsonl           # table of story S5
+python review/scripts/08_reliability.py <workdir>/corpus.jsonl           # reliability figures of the article
 ```
 Selection decisions (`decisions.csv`) are manual and have no script.
