@@ -1,20 +1,16 @@
 import os
 import json
-import time
-import requests
 import argparse
 import frontmatter
 import bibtexparser
+
+from citations import doi_map as build_doi_map, fetch_citations
 
 # --- CONFIGURACIÓN (Asegúrate de que estas rutas son correctas) ---
 MILESTONES_DIR = 'milestones'
 JSON_FILE = 'static/data/timeline_data.json'
 BIB_FILE = 'static/data/publications.bib'
 CACHE_FILE = 'scripts/process_cache.json'
-API_BASE_URL = 'https://api.semanticscholar.org/graph/v1/paper/DOI:'
-
-NORMAL_DELAY = 3
-MAX_RETRIES = 2
 
 # ==========================================
 # 1. GESTIÓN DE CACHÉ Y ARCHIVOS
@@ -49,8 +45,7 @@ def get_doi_map_from_bib(bib_path):
     if not os.path.exists(bib_path): return {}
     with open(bib_path, 'r', encoding='utf-8') as f:
         db = bibtexparser.load(f)
-    return {e.get('ID'): (e.get('doi') or e.get('DOI')).strip().replace('\\', '') 
-            for e in db.entries if (e.get('doi') or e.get('DOI'))}
+    return build_doi_map(db.entries)
 
 def process_markdown_files(cache, nodes_dict):
     """Actualiza nodes_dict basándose en los archivos MD."""
@@ -58,20 +53,21 @@ def process_markdown_files(cache, nodes_dict):
         print(f"❌ Error: No existe la carpeta {MILESTONES_DIR}")
         return False
 
-    files = [f for f in os.listdir(MILESTONES_DIR) if f.endswith('.md')]
+    files = [f for f in os.listdir(MILESTONES_DIR) if f.endswith('.md') and f != 'template.md']
     any_change = False
     
-    # Lista de IDs que existen actualmente en archivos físicos
-    present_ids = []
+    # IDs que existen actualmente en archivos físicos
+    present_ids = set()
 
     for filename in files:
         path = os.path.join(MILESTONES_DIR, filename)
         mtime = os.path.getmtime(path)
         
-        # Leemos el archivo si es nuevo o ha cambiado
-        if cache.get(filename) != mtime or filename not in cache:
+        # Leemos siempre el archivo (es barato y evita nodos obsoletos)
+        post = frontmatter.load(path)
+        present_ids.add(post.metadata.get('id'))
+        if cache.get(filename) != mtime or post.metadata.get('id') not in nodes_dict:
             print(f"📄 Procesando archivo: {filename}")
-            post = frontmatter.load(path)
             metadata = post.metadata
             
             # NORMALIZACIÓN: Asegurar que 'id' y 'parents' existan
@@ -93,28 +89,28 @@ def process_markdown_files(cache, nodes_dict):
             nodes_dict[node_id] = metadata
             cache[filename] = mtime
             any_change = True
-        
+
+    # Eliminar los nodos cuyo archivo ya no existe
+    for node_id in set(nodes_dict) - present_ids:
+        print(f"🗑️ Hito eliminado: {node_id}")
+        del nodes_dict[node_id]
+        any_change = True
+
     return any_change
 
 def update_node_citations(nodes_dict, doi_map, force_update):
-    updated = False
-    for nid, node in nodes_dict.items():
-        doi = doi_map.get(nid)
-        if doi and (node.get('citations') in [0, None] or force_update):
-            print(f"📡 Consultando citas para: {nid}")
-            count = fetch_citations_from_api(doi)
-            if count is not None:
-                node['citations'] = count
-                updated = True
-                time.sleep(NORMAL_DELAY)
-    return updated
-
-def fetch_citations_from_api(doi):
-    url = f"{API_BASE_URL}{doi}?fields=citationCount"
+    pending = [n for n in nodes_dict.values() if force_update or not n.get('citations')]
+    if not pending:
+        return False
     try:
-        res = requests.get(url, timeout=10)
-        return res.json().get('citationCount') if res.status_code == 200 else None
-    except: return None
+        counts = fetch_citations(pending, doi_map)
+    except Exception as e:  # sin red el JSON se genera igualmente, conservando las citas previas
+        print(f"⚠️ No se pudieron consultar las citas en OpenAlex: {e}")
+        return False
+    for nid, count in counts.items():
+        nodes_dict[nid]['citations'] = count
+    print(f"📡 Citas obtenidas de OpenAlex: {len(counts)}/{len(pending)}")
+    return bool(counts)
 
 # ==========================================
 # 3. ORQUESTADOR

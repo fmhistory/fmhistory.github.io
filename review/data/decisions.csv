@@ -1,0 +1,590 @@
+openalex,year,title,venue,doi,source,topic_level,citations,local_citations,criteria,decision,milestone_or_reason
+W2120789318,,"#ifdef Considered Harmful, or Portability Experience With C News",,,backward,,209,129,IC2,included,Spencer1992_IfdefHarmful
+W2134119432,1972,On the criteria to be used in decomposing systems into modules,Communications of the ACM,10.1145/361598.361623,backward,,5938,116,IC2,merged,Parnas1976_ProgramFamilies
+W2116844130,1976,On the Design and Development of Program Families,IEEE Transactions on Software Engineering,10.1109/tse.1976.233797,backward,B,965,294,IC2+IC5,included,Parnas1976_ProgramFamilies
+W2005004006,1982,R1: A rule-based configurer of computer systems,Artificial Intelligence,10.1016/0004-3702(82)90021-2,backward,,1107,28,IC3,included,McDermott1982_R1
+W2165875645,1984,The Draco Approach to Constructing Software from Reusable Components,IEEE Transactions on Software Engineering,10.1109/tse.1984.5010280,backward,,497,62,IC3,included,Neighbors1984_Draco
+W2080267935,1986,Graph-Based Algorithms for Boolean Function Manipulation,IEEE Transactions on Computers,10.1109/tc.1986.1676819,backward,,10123,76,IC3,included,Bryant1986_GraphBasedBDD
+W2125565960,1988,GENESIS: an extensible database management system,IEEE Transactions on Software Engineering,10.1109/32.9057,backward,,236,17,IC3,included,Batory1988_GENESIS
+W2021481978,1989,Design recovery for maintenance and reuse,Computer,10.1109/2.30731,backward,,439,11,,excluded,EC3: design recovery (Desire system); it is not the source of the ROSE reuse system
+W2045066785,1989,Expert systems for configuration at Digital: XCON and beyond,Communications of the ACM,10.1145/62065.62067,backward,,408,49,,merged,McDermott1982_R1
+W1481601796,1989,Towards a generic model of configuraton tasks,International Joint Conference on Artificial Intelligence,,backward,,528,60,IC3,included,Mittal1989_ConfigurationTask
+W2049075653,1990,Domain analysis: an introduction,ACM SIGSOFT Softw. Eng. Notes,10.1145/382296.382703,automatic,B,407,64,IC3,included,PrietoDiaz1990_DomainAnalysis
+W2099213660,1990,Feature-Oriented Domain Analysis (FODA) Feasibility Study,Defense Technical Information Center (DTIC),10.21236/ada235785,backward,A,4830,2468,IC2+IC4+IC5,included,Kang1990_FODA
+W1587150314,1991,Domain analysis and software systems modeling,IEEE Computer Society Press eBooks,,backward,B,262,37,,merged,PrietoDiaz1990_DomainAnalysis
+W2294861651,1992,Software Reuse,ACM Comput. Surv.,10.1145/130844.130856,automatic,B,1676,190,IC2+IC5,excluded,"EC2: general software reuse survey, not specific to variability"
+W2023546887,1992,The design and implementation of hierarchical software systems with reusable components,ACM Transactions on Software Engineering and Methodology,10.1145/136586.136587,backward,,659,140,IC2,included,Batory1992_GenVoca
+W2065002675,1993,Feature modelling and conversion—Key concepts to concurrent engineering,Computers in Industry,10.1016/0166-3615(93)90045-3,backward,A,145,11,IC2,excluded,EC2: homonym (geometric form features in CAD)
+W1649645444,1994,Design Patterns: Elements of Reusable Object-Oriented Software,,,backward,,18890,224,IC2,excluded,"EC5: general foundation or research method, not specific to variability"
+W2029414465,1996,Aspect-oriented programming,ACM Computing Surveys,10.1145/242224.242420,backward,,2329,110,IC2,merged,Kiczales1997_AOP
+W1596531711,1996,Investment Analysis of Software Assets for Product Lines.,,,backward,B,108,56,,merged,Bockle2004_ROI
+W4254691308,1997,Aspect-oriented programming,Lecture Notes in Computer Science,10.1007/bfb0053381,backward,,4408,244,IC2,included,Kiczales1997_AOP
+W1591471358,1997,Feature-Oriented Programming: A Fresh Look at Objects,ECOOP,10.1007/bfb0053389,automatic,B,529,227,IC1+IC2+IC5,included,Prehofer1997_FOP
+W2496223582,1997,"Software reuse architecture, process, and organization for business success",Israel Conference on Computer Systems and Software Engineering,10.1109/iccsse.1997.599879,backward,B,212,52,IC3,included,Griss1997_RSEB
+W2122796178,1997,The AETG system: an approach to testing based on combinatorial design,IEEE Transactions on Software Engineering,10.1109/32.605761,backward,,1151,85,,merged,Kuhn2004_FaultInteractions
+W1991319391,1998,Commonality and Variability in Software Engineering,IEEE Softw.,10.1109/52.730836,automatic,B,431,171,IC2,included,Coplien1998_SCV
+W2014341247,1998,Configuring large systems using generative constraint satisfaction,IEEE Intelligent Systems and their Applications,10.1109/5254.708434,backward,B,254,55,,merged,Sabin1998_ConfigurationFrameworks
+W2156817008,1998,Distributed feature composition: a virtual architecture for telecommunications services,IEEE Transactions on Software Engineering,10.1109/32.729683,backward,,295,26,,merged,Calder2003_FeatureInteraction
+W1787802610,1998,FODAcom: an experience with domain analysis in the Italian telecom industry,ICSR,10.1109/icsr.1998.685741,manual,A,35,17,IC2,excluded,EC3: application report of FODA
+W1591726984,1998,FORM: A Feature-Oriented Reuse Method with Domain-Specific Reference Architectures,Ann. Softw. Eng.,10.1023/a:1018980625587,automatic,B,1082,581,IC2+IC5,included,Kang1998_FORM
+W2474428437,1998,"Integrating Feature Modeling with the RSEB Proceedings of Fifth International Conference on Software Reuse, Victoria, B.C., 1998",,,backward,A,51,36,IC2,merged,Griss1998_FeatuRSEB
+W2114152285,1998,Integrating feature modeling with the RSEB,ICSR,10.1109/icsr.1998.685732,manual,A,311,242,IC2,included,Griss1998_FeatuRSEB
+W2020893644,1998,Product Configuration Frameworks - A Survey,IEEE Intell. Syst.,10.1109/5254.708432,automatic,B,579,93,IC3,included,Sabin1998_ConfigurationFrameworks
+W2014899604,1998,Towards a general ontology of configuration,"Artificial intelligence for engineering design, analysis and manufacturing",10.1017/s0890060498124083,backward,B,294,67,,merged,Mittal1989_ConfigurationTask
+W2001907377,1998,Version Models for Software Configuration Management,ACM Comput. Surv.,10.1145/280277.280280,automatic,B,742,98,IC3,included,Conradi1998_VersionModels
+W2065046873,1999,A Systematic Approach to Derive the Scope of Software Product Lines,ICSE,10.1145/302405.302409,automatic,B,142,67,,merged,Bayer1999_PuLSE
+W2060742374,1999,Components and generative programming (invited paper),ACM SIGSOFT Software Engineering Notes,10.1145/318774.318779,forward,A,68,10,IC2,merged,Czarnecki2000_GenerativeProgramming
+W2615076667,1999,Evolution in software product lines: two cases,J. Softw. Maintenance Res. Pract.,10.1002/(sici)1096-908x(199911/12)11:6<391::aid-smr199>3.0.co;2-8,automatic,B,147,110,IC2+IC5,included,Svahnberg1999_SPLEvolution
+W2070005657,1999,Feature-Oriented Engineering of PBX Software for Adaptability and Reuseability,Softw. Pract. Exp.,10.1002/(sici)1097-024x(199908)29:10<875::aid-spe262>3.0.co;2-w,automatic,A,45,29,IC2+IC4,merged,Lee2002_FMGuidelines
+W1991604845,1999,N degrees of separation: multi-dimensional separation of concerns,ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion),10.1145/302405.302457,backward,,1413,135,IC2,included,Tarr1999_Hyperspaces
+W2041248759,1999,Product-Line Architectures in Industry: A Case Study,ICSE,10.1145/302405.302690,automatic,B,101,40,,merged,Bosch2000_ProductLineArchitecture
+W1978591382,1999,PuLSE: A Methodology to Develop Software Product Lines,SSR,10.1145/303008.303063,manual,B,419,222,IC2,included,Bayer1999_PuLSE
+W1531088406,1999,Software product-line engineering : a family-based software development process,Addison-Wesley eBooks,,backward,B,897,390,IC2+IC5,included,Weiss1999_FAST
+W1571440521,2000,Applying Feature Models in Industrial Settings,Software Product Lines,10.1007/978-1-4615-4339-8_3,backward,A,64,43,IC2,merged,Lee2002_FMGuidelines
+W1537143334,2000,Component-Based Product Line Development: The KobrA Approach,Software Product Lines,10.1007/978-1-4615-4339-8_16,backward,B,225,104,IC2,merged,Bayer1999_PuLSE
+W1554977156,2000,Design and use of software architectures : adopting and evolving a product-line approach,Addison-Wesley eBooks,,backward,B,1276,433,IC2+IC5,included,Bosch2000_ProductLineArchitecture
+W2072561921,2000,Feature-based approach to object-oriented engineering of applications for reuse,Software: Practice and Experience,10.1002/1097-024x(20000725)30:9<1025::aid-spe323>3.0.co;2-w,backward,A,88,45,IC2+IC4,merged,Lee2002_FMGuidelines
+W1500250067,2000,"Generative Programming: Methods, Tools, and Applications",,,backward,A,2803,899,IC2+IC5,included,Czarnecki2000_GenerativeProgramming
+W2108235405,2000,Issues Concerning Variability in Software Product Lines,IW-SAPF,10.1007/978-3-540-44542-5_17,automatic,B,76,34,,merged,Bosch2001_VariabilityIssues
+W1541290946,2000,Scoping Software Product Lines,Software Product Lines,10.1007/978-1-4615-4339-8_27,backward,B,47,27,,merged,Schmid2002_Scoping
+W2046278272,2000,Semantic feature modelling,Comput. Aided Des.,10.1016/s0010-4485(99)00090-1,automatic,A,272,13,IC2,excluded,EC2: homonym (geometric form features in CAD)
+W2125579889,2000,The Koala component model for consumer electronics software,Computer,10.1109/2.825699,backward,,842,130,IC2,included,Ommering2000_Koala
+W1560222722,2001,A Standard Problem for Evaluating Product-Line Methodologies,GCSE,10.1007/3-540-44800-4_2,automatic,B,216,126,IC2,excluded,"EC3: benchmark problem, not a feature model concept"
+W1610570299,2001,An Overview of AspectJ,Lecture Notes in Computer Science,10.1007/3-540-45337-7_18,backward,,2951,103,IC2,merged,Kiczales1997_AOP
+W1496187783,2001,Comprehensive Variability Modelling to Facilitate Efficient Variability Treatment,PFE,10.1007/3-540-47833-7_26,manual,A,20,12,IC2,merged,Bosch2001_VariabilityIssues
+W1784687733,2001,Easing the Transition to Software Mass Customization,PFE,10.1007/3-540-47833-7_25,manual,B,334,236,IC2+IC5,included,Krueger2001_AdoptionBarrier
+W2068847249,2001,Feature integration using a feature construct,Science of Computer Programming,10.1016/s0167-6423(00)00018-6,backward,,154,71,,merged,Calder2003_FeatureInteraction
+W1991849845,2001,Feature-oriented programming: A new way of object composition,Concurr. Comput. Pract. Exp.,10.1002/cpe.583,automatic,A,40,21,IC1+IC2,merged,Prehofer1997_FOP
+W1984544455,2001,Implementing product line variabilities,SSR,10.1145/375212.375269,manual,B,201,118,IC2,merged,Svahnberg2005_RealizationTaxonomy
+W2168663075,2001,Managing variability in software architectures,SSR,10.1145/375212.375274,manual,B,128,60,,merged,Gurp2001_VariabilityNotion
+W4206837524,2001,Mass Customization,Wiley eBooks,10.1002/9780470172339.ch25,backward,B,322,38,IC3,included,Tseng2001_MassCustomization
+W2142874510,2001,On the Notion of Variability in Software Product Lines,WICSA,10.1109/wicsa.2001.948406,automatic,B,615,336,IC2+IC5,included,Gurp2001_VariabilityNotion
+W1539253423,2001,Product Configuration View to Software Product Families,,,backward,B,29,14,,merged,Asikainen2007_Kumbang
+W2100268927,2001,Product Line Analysis: A Practical Introduction,Defense Technical Information Center (DTIC),10.21236/ada388924,backward,A,69,37,IC2+IC4,merged,Clements2001_SPLPracticesAndPatterns
+W1501652040,2001,Software Product Lines: Practices and Patterns,,,backward,B,3453,1713,IC2+IC5,included,Clements2001_SPLPracticesAndPatterns
+W4245271266,2001,Testing a Software Product Line,Defense Technical Information Center (DTIC),10.21236/ada401736,backward,B,146,89,IC5,included,McGregor2001_SPLTesting
+W1825558883,2001,Variability Issues in Software Product Lines,PFE,10.1007/3-540-47833-7_3,manual,B,230,144,IC2+IC5,included,Bosch2001_VariabilityIssues
+W4230108451,2002,A comprehensive product line scoping approach and its validation,ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion),10.1145/581413.581415,backward,B,91,43,IC3,included,Schmid2002_Scoping
+W2110128404,2002,A comprehensive product line scoping approach and its validation,ICSE,10.1145/581339.581415,automatic,B,62,40,,merged,Schmid2002_Scoping
+W2126105956,2002,A fast and elitist multiobjective genetic algorithm: NSGA-II,IEEE Transactions on Evolutionary Computation,10.1109/4235.996017,backward,,57862,131,IC2,excluded,"EC5: general foundation or research method, not specific to variability"
+W2133675710,2002,An Empirical Analysis of C Preprocessor Use,IEEE Trans. Software Eng.,10.1109/tse.2002.1158288,automatic,B,259,116,IC2,merged,Liebig2010_FortyProductLines
+W2167500728,2002,Component software beyond object oriented programming,,,backward,,2913,103,IC2,excluded,"EC5: general foundation or research method, not specific to variability"
+W1594445969,2002,Component-Based Product-Line Engineering with the UML,ICSR,10.1007/3-540-46020-9_34,manual,B,392,122,IC2,merged,Ziadi2003_UMLProfile
+W1635782815,2002,Concepts and Guidelines of Feature Modeling for Product Line Software Engineering,ICSR,10.1007/3-540-46020-9_5,manual,A,401,248,IC2+IC4+IC5,included,Lee2002_FMGuidelines
+W2048859977,2002,Domain-Specific Language Design Requires Feature Descriptions,Journal of Computing and Information Technology,10.2498/cit.2002.01.01,backward,A,390,154,IC2+IC5,included,Deursen2002_FDL
+W2135601664,2002,EXTENDING FEATURE DIAGRAMS WITH UML MULTIPLICITIES,,,backward,A,136,99,IC2,included,Riebisch2002_Multiplicities
+W2040961707,2002,Eliminating the adoption barrier,IEEE Software,10.1109/ms.2002.1020284,backward,,107,70,,merged,Krueger2001_AdoptionBarrier
+W1608589721,2002,Feature Modeling: A Meta-Model to Enhance Usability and Usefulness,SPLC,10.1007/3-540-45652-x_13,manual,A,80,55,IC2+IC4,merged,Riebisch2002_Multiplicities
+W2090403712,2002,Feature-Oriented Project Line Engineering,IEEE Softw.,10.1109/ms.2002.1020288,automatic,B,621,324,IC2+IC5,included,Kang2002_FOPLE
+W1530679938,2002,Generative Programming for Embedded Software: An Industrial Experience Report,GPCE,10.1007/3-540-45821-2_10,manual,,182,120,IC2,merged,Czarnecki2000_GenerativeProgramming
+W1513956993,2002,"Maturity and Evolution in Software Product Lines: Approaches, Artefacts and Organization",SPLC,10.1007/3-540-45652-x_16,manual,B,190,98,IC3,included,Bosch2002_Maturity
+W2140249393,2002,Mixin layers: an object-oriented implementation technique for refinements and collaboration-based designs,ACM Transactions on Software Engineering and Methodology,10.1145/505145.505148,backward,,383,126,IC2,included,Smaragdakis2002_MixinLayers
+W2137965151,2002,Modeling and Using Product Line Variability in Automotive Systems,IEEE Softw.,10.1109/ms.2002.1020289,automatic,B,145,69,,merged,Reiser2007_MultiLevelFeatureTrees
+W2129389291,2002,Multiple-View Meta-Modeling of Software Product Lines,ICECCS,10.1109/iceccs.2002.1181517,automatic,A,68,37,IC2,merged,Ziadi2003_UMLProfile
+W1971890097,2002,SEI's Software Product Line Tenets,IEEE Softw.,10.1109/ms.2002.1020285,automatic,B,325,143,IC2,merged,Clements2001_SPLPracticesAndPatterns
+W2118758180,2002,Software Product Families in Europe: The Esaps & Café Projects,IEEE Softw.,10.1109/ms.2002.1020286,automatic,B,207,112,IC2,merged,Linden2007_SPLInAction
+W2157849449,2002,The Economic Impact of Product Line Adoption and Evolution,IEEE Softw.,10.1109/ms.2002.1020287,automatic,B,189,109,IC2+IC5,merged,Krueger2001_AdoptionBarrier
+W1509367797,2002,Using First-Order Logic for Product Line Model Validation,SPLC,10.1007/3-540-45652-x_11,manual,B,289,202,IC2+IC5,included,Mannion2002_FirstOrderLogic
+W2129842352,2003,A Feature Oriented Approach to Modeling and Reusing Requirements of Software Product Lines,COMPSAC,10.1109/cmpsac.2003.1245350,automatic,A,40,21,IC2,merged,Lee2002_FMGuidelines
+W1819719652,2003,A Koala-Based Approach for Modelling and Deploying Configurable Software Product Families,PFE,10.1007/978-3-540-24667-1_17,manual,B,61,44,,merged,Ommering2000_Koala
+W149825191,2003,A Meta-model for Representing Variability in Product Family Development,PFE,10.1007/978-3-540-24667-1_6,manual,B,118,75,IC5,merged,Bosch2001_VariabilityIssues
+W2126420321,2003,Capturing Timeline Variability with Transparent Configuration Environments,Utrecht University Repository (Utrecht University),,forward,A,26,12,IC2,merged,Deursen2002_FDL
+W3023491930,2003,Communicating the Variability of a Software-Product Family to Customers,Softw. Syst. Model.,10.1007/s10270-003-0019-9,automatic,B,238,138,IC2,merged,Pohl2005_SPLEngineering
+W1985769033,2003,Consistency-based diagnosis of configuration knowledge bases,Artificial Intelligence,10.1016/s0004-3702(03)00117-6,backward,,253,30,,merged,Junker2004_QuickXplain
+W2170276232,2003,Details of Formalized Relations in Feature Models Using OCL,ECBS,10.1109/ecbs.2003.1194811,automatic,A,72,45,IC2,merged,Riebisch2002_Multiplicities
+W1549367412,2003,Dynamic Software Reconfiguration in Software Product Families,PFE,10.1007/978-3-540-24667-1_33,manual,B,92,47,,merged,Lee2006_DynamicReconfiguration
+W2133940401,2003,Employing Fuzzy Logic in Feature Diagrams to Model Variability in Software Product-Lines,ECBS,10.1109/ecbs.2003.1194812,automatic,A,28,17,IC2,excluded,EC3: extension without continuity in the corpus
+W2108999965,2003,Feature interaction: a critical review and considered forecast,Comput. Networks,10.1016/s1389-1286(02)00352-3,automatic,,485,123,IC2,included,Calder2003_FeatureInteraction
+W2125682153,2003,Locating features in source code,IEEE Transactions on Software Engineering,10.1109/tse.2003.1183929,backward,,616,45,,merged,Kastner2014_VariabilityMining
+W130348806,2003,Towards a More Precise Definition of Feature Models,,,backward,A,88,39,IC2,merged,Riebisch2002_Multiplicities
+W1496907652,2003,Towards a UML Profile for Software Product Lines,PFE,10.1007/978-3-540-24667-1_10,manual,B,169,113,IC2,included,Ziadi2003_UMLProfile
+W1577506174,2004,A Propositional Logic-Based Method for Verification of Feature Models,ICFEM,10.1007/978-3-540-30482-1_16,automatic,A,154,115,IC2+IC4,included,Zhang2004_EquivalentFeatures
+W1972906196,2004,A customizable approach to full lifecycle variability management,Sci. Comput. Program.,10.1016/j.scico.2003.04.002,automatic,B,216,152,IC2+IC5,merged,Schmid2011_DecisionModeling
+W1583539488,2004,COVAMOF: A Framework for Modeling Variability in Software Product Families,SPLC,10.1007/978-3-540-28630-1_12,manual,B,284,174,IC2+IC5,included,Sinnema2004_COVAMOF
+W2429471114,2004,Calculating ROI for Software Product Lines,IEEE Softw.,10.1109/ms.2004.1293069,automatic,B,194,89,IC3,included,Bockle2004_ROI
+W4236083017,2004,Feature-Oriented Programming and the AHEAD Tool Suite,ICSE,10.1109/icse.2004.1317496,automatic,B,125,56,,merged,Batory2004_AHEAD
+W2044987604,2004,FeaturePlugin: feature modeling plug-in for Eclipse,eTX,10.1145/1066129.1066143,automatic,A,289,206,IC2,included,Antkiewicz2004_FeaturePlugin
+W2085030676,2004,Modeling variability in software product lines with the variation point model,Sci. Comput. Program.,10.1016/j.scico.2003.04.004,automatic,B,85,43,,merged,Svahnberg2005_RealizationTaxonomy
+W2023862309,2004,Product family testing: a survey,ACM SIGSOFT Softw. Eng. Notes,10.1145/979743.979766,automatic,B,128,73,IC5,merged,McGregor2001_SPLTesting
+W1763513967,2004,QUICKXPLAIN: preferred explanations and relaxations for over-constrained problems,National Conference on Artificial Intelligence,,backward,,593,43,IC3,included,Junker2004_QuickXplain
+W2075642720,2004,Scaling step-wise refinement,IEEE Transactions on Software Engineering,10.1109/tse.2004.23,backward,,789,375,IC2,included,Batory2004_AHEAD
+W2061659496,2004,"Software Factories: Assembling Applications with Patterns, Models, Frameworks and Tools",GPCE,10.1007/978-3-540-30175-2_26,manual,,467,54,IC3,included,Greenfield2004_SoftwareFactories
+W2128204165,2004,Software fault interactions and implications for software testing,IEEE Transactions on Software Engineering,10.1109/tse.2004.24,backward,,951,139,IC2,included,Kuhn2004_FaultInteractions
+W1570173564,2004,Staged Configuration Using Feature Models,SPLC,10.1007/978-3-540-28630-1_17,manual,A,550,387,IC1+IC2+IC4+IC5,included,Czarnecki2004_StagedConfiguration
+W1967180522,2004,Variability management with feature models,Sci. Comput. Program.,10.1016/j.scico.2003.04.005,automatic,A,189,138,IC2+IC5,included,Beuche2004_PureVariants
+W2099592945,2004,Variability management with feature-oriented programming and aspects,SIGSOFT FSE,10.1145/1029894.1029915,automatic,B,143,58,,merged,Apel2005_FeatureCpp
+W1525181210,2004,XML-Based Feature Modelling,ICSR,10.1007/978-3-540-27799-6_9,manual,A,75,50,IC2,merged,Beuche2004_PureVariants
+W198254689,2005,A semantic web approach to feature modeling and verification,,,backward,A,82,50,IC3,included,Wang2005_SemanticWeb
+W2171041293,2005,A taxonomy of variability realization techniques,Softw. Pract. Exp.,10.1002/spe.652,automatic,B,498,286,IC2+IC5,included,Svahnberg2005_RealizationTaxonomy
+W2125247206,2005,An Approach to Constructing Feature Models Based on Requirements Clustering,RE,10.1109/re.2005.9,automatic,A,195,102,IC2+IC5,included,Chen2005_RequirementsClustering
+W1608654004,2005,Automated Reasoning on Feature Models,CAiSE,10.1007/11431855_34,automatic,A,513,397,IC1+IC2+IC5,included,Benavides2005_AutomatedReasoning
+W1485617965,2005,Designing Software Product Lines with UML,SEW Tutorial Notes,10.1109/sew.2005.5,automatic,B,139,85,,merged,Ziadi2003_UMLProfile
+W2113201637,2005,"Feature Models, Grammars, and Propositional Formulas",SPLC,10.1007/11554844_3,manual,A,1500,1080,IC1+IC2+IC4+IC5,included,Batory2005_FMsGrammarsAndPropositionalFormulas
+W2071631718,2005,FeatureC++: On the Symbiosis of Feature-Oriented and Aspect-Oriented Programming,GPCE,10.1007/11561347_10,manual,,219,103,IC2,included,Apel2005_FeatureCpp
+W2172146003,2005,Formal Semantics and Verification for Feature Modeling,ICECCS,10.1109/iceccs.2005.48,automatic,A,158,115,IC2,included,Sun2005_FormalSemantics
+W2067838808,2005,Formalizing cardinality-based feature models and their specialization,Softw. Process. Improv. Pract.,10.1002/spip.213,automatic,A,792,579,IC2+IC4+IC5,included,Czarnecki2005_CardinalityFMs
+W2094810043,2005,Mapping Features to Models: A Template Approach Based on Superimposed Variants,GPCE,10.1007/11561347_28,manual,,690,419,IC2,included,Czarnecki2005_ModelTemplates
+W1586593724,2005,Model-Based System Testing of Software Product Families,CAiSE,10.1007/11431855_36,automatic,B,115,63,IC5,merged,McGregor2001_SPLTesting
+W2121789613,2005,Product derivation in software product families: a case study,J. Syst. Softw.,10.1016/j.jss.2003.11.012,automatic,B,291,185,IC2,merged,Sinnema2004_COVAMOF
+W2477378326,2005,"Software Product Line Engineering - Foundations, Principles, and Techniques",Springer eBooks,10.1007/3-540-28901-1,automatic,B,3765,2084,IC2+IC5,included,Pohl2005_SPLEngineering
+W1995689188,2005,Staged configuration through specialization and multilevel configuration of feature models,Softw. Process. Improv. Pract.,10.1002/spip.225,automatic,A,546,394,IC2+IC4+IC5,included,Czarnecki2005_StagedConfiguration
+W1849935949,2005,"The PLUSS Approach - Domain Modeling with Features, Use Cases and Use Case Realizations",SPLC,10.1007/11554844_5,manual,,182,125,IC2,included,Eriksson2005_PLUSS
+W2166567600,2005,The Structured Intuitive Model for Product Line Economics (SIMPLE),KiltHub Repository,10.1184/r1/6585293,backward,B,91,49,,merged,Bockle2004_ROI
+W1575269409,2005,Tracing software product line variability: from problem to solution space,Publikationsdatenbank der Fraunhofer-Gesellschaft (Fraunhofer-Gesellschaft),,backward,A,126,78,,merged,Anquetil2010_Traceability
+W2023958665,2005,fmp and fmp2rsm: eclipse plug-ins for modeling features using model templates,"Companion to the ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA Companion)",10.1145/1094855.1094934,backward,A,34,28,,merged,Antkiewicz2004_FeaturePlugin
+W2114206039,2006,A Feature-Oriented Approach to Developing Dynamically Reconfigurable Products in Product Line Engineering,SPLC,10.1109/spline.2006.1691585,manual,B,111,71,IC3,included,Lee2006_DynamicReconfiguration
+W2673479872,2006,A First Step Towards a Framework for the Automated Analysis of Feature Models,,,backward,A,64,50,IC4,merged,Benavides2007_FaMa
+W2112135119,2006,A Practical Guide to Product Line Scoping,SPLC,10.1109/spline.2006.1691572,manual,B,54,25,,merged,Schmid2002_Scoping
+W138147603,2006,A Survey on the Automated Analyses of Feature Models.,JISBD,,backward,A,66,49,,merged,Batory2006_ChallengesAhead
+W2118799888,2006,A Unified Conceptual Foundation for Feature Modelling,SPLC,10.1109/spline.2006.1691575,manual,A,88,65,IC2+IC5,merged,Czarnecki2006_ViewsOnOntologies
+W2015315253,2006,A foundation for behavioural conformance in software product line architectures,ROSATEA,10.1145/1147249.1147254,automatic,B,167,101,IC2,merged,Classen2013_FTS
+W2123876406,2006,Addressing quality attributes in domain analysis for product lines,IEE Proc. Softw.,10.1049/ip-sen:20050008,automatic,A,60,43,,merged,Soltani2012_NonFunctionalConfiguration
+W2082677523,2006,Automated analysis of feature models: challenges ahead,Commun. ACM,10.1145/1183236.1183264,automatic,A,256,199,IC2+IC4+IC5,included,Batory2006_ChallengesAhead
+W2165096715,2006,Coverage and adequacy in software product line testing,ROSATEA,10.1145/1147249.1147257,automatic,B,152,100,IC2+IC5,merged,McGregor2001_SPLTesting
+W1986531046,2006,Covering Arrays for Efficient Fault Characterization in Complex Configuration Spaces,IEEE Trans. Software Eng.,10.1109/tse.2006.8,automatic,B,299,77,,merged,Cohen2008_ConstrainedCIT
+W2125853721,2006,Feature Diagrams: A Survey and a Formal Semantics,RE,10.1109/re.2006.23,automatic,A,518,336,IC2+IC4+IC5,included,Schobbens2006_FDSurvey
+W1546903882,2006,Feature Model Based on Description Logics,KES (2),10.1007/11893004_145,automatic,A,37,30,,merged,Wang2005_SemanticWeb
+W2163245363,2006,Feature Models are Views on Ontologies,SPLC,10.1109/spline.2006.1691576,manual,A,190,107,IC2,included,Czarnecki2006_ViewsOnOntologies
+W2169671088,2006,Feature oriented refactoring of legacy applications,ICSE,10.1145/1134285.1134303,automatic,B,282,146,IC2+IC5,merged,Alves2006_RefactoringSPL
+W2109562057,2006,Managing Highly Complex Product Families with Multi-Level Feature Trees,RE,10.1109/re.2006.39,automatic,A,75,48,,merged,Hartmann2008_ContextVariability
+W2162450957,2006,Modeling Dependencies in Product Families with COVAMOF,ECBS,10.1109/ecbs.2006.49,automatic,A,53,36,,merged,Sinnema2004_COVAMOF
+W2145369817,2006,Ontology-Based Feature Modeling and Application-Oriented Tailoring,ICSR,10.1007/11763864_7,manual,A,46,25,,merged,Czarnecki2006_ViewsOnOntologies
+W2130809755,2006,Refactoring product lines,GPCE,10.1145/1173706.1173737,manual,A,236,162,IC2,included,Alves2006_RefactoringSPL
+W1751363156,2006,Software Product Line Engineering with the UML: Deriving Products,Software Product Lines,10.1007/978-3-540-33253-4_15,manual,B,153,106,IC2,merged,Ziadi2003_UMLProfile
+W1525931189,2006,Software Product Line Hall of Fame,SPLC,10.1109/spline.2006.1691614,manual,B,31,22,,merged,Flores2012_GeneralMotors
+W1987824108,2006,Software product line testing,Commun. ACM,10.1145/1183236.1183271,automatic,B,125,72,IC5,merged,McGregor2001_SPLTesting
+W2145476988,2006,Testing and inspecting reusable product line components: first empirical results,ISESE,10.1145/1159733.1159762,automatic,B,46,23,IC5,merged,McGregor2001_SPLTesting
+W2108425969,2006,Using Product Line Techniques to Build Adaptive Systems,SPLC,10.1109/spline.2006.1691586,manual,A,123,60,,merged,Hallsteinsen2008_DSPL
+W2112000202,2006,Verifying feature-based model templates against well-formedness OCL constraints,GPCE,10.1145/1173706.1173738,manual,B,352,235,IC2+IC5,included,Czarnecki2006_TemplateVerification
+W2166408554,2007,A behavioural model for product families,ESEC/SIGSOFT FSE,10.1145/1287624.1287700,automatic,B,41,30,,merged,Beek2016_ModalTransitionSystems
+W2223419600,2007,Automated Merging of Feature Models Using Graph Transformations,GTTSE,10.1007/978-3-540-88643-3_15,automatic,A,85,54,,merged,Acher2009_ComposingFMs
+W2107294078,2007,BigLever software gears and the 3-tiered SPL methodology,"Companion to the ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA Companion)",10.1145/1297846.1297918,backward,B,64,50,,merged,Beuche2004_PureVariants
+W2160616025,2007,Classifying variability modeling techniques,Inf. Softw. Technol.,10.1016/j.infsof.2006.08.001,automatic,A,242,186,IC2+IC5,merged,Czarnecki2012_CoolFeatures
+W1990432510,2007,Decision-Oriented Modeling of Product Line Architectures,WICSA,10.1109/wicsa.2007.21,automatic,A,33,21,,merged,Schmid2011_DecisionModeling
+W8322905,2007,DecisionKing: A Flexible and Extensible Tool for Integrated Variability Modeling.,Variability Modelling of Software-Intensive Systems,,backward,A,47,29,,merged,Dhungana2011_DOPLER
+W2156315212,2007,"Disambiguating the Documentation of Variability in Software Product Lines: A Separation of Concerns, Formalization and Automated Analysis",RE,10.1109/re.2007.61,automatic,A,306,230,IC2+IC5,included,Metzger2007_OVM
+W73845772,2007,Fama: Tooling a Framework for the Automated Analysis of Feature Models,Variability Modelling of Software-Intensive Systems,,backward,A,262,194,IC1+IC2+IC4,included,Benavides2007_FaMa
+W3144844596,2007,Feature Diagrams and Logics: There and Back Again,SPLC,10.1109/spline.2007.24,manual,A,336,234,IC2,included,Czarnecki2007_LogicsBackAgain
+W2052598892,2007,Generic semantics of feature diagrams,Comput. Networks,10.1016/j.comnet.2006.08.008,automatic,A,499,352,IC2+IC5,included,Schobbens2007_VFD
+W2167406760,2007,Integration Testing in Software Product Line Engineering: A Model-Based Technique,FASE,10.1007/978-3-540-71289-3_25,automatic,B,46,21,IC5,merged,McGregor2001_SPLTesting
+W2143361941,2007,Interaction testing of highly-configurable systems in the presence of constraints,ISSTA,10.1145/1273463.1273482,automatic,B,299,93,,merged,Cohen2008_ConstrainedCIT
+W2088525832,2007,Kumbang: A domain ontology for modelling variability in software product families,Adv. Eng. Informatics,10.1016/j.aei.2006.11.007,automatic,B,128,69,IC3,included,Asikainen2007_Kumbang
+W1959890433,2007,Modal I/O Automata for Interface and Product Line Theories,ESOP,10.1007/978-3-540-71316-6_6,automatic,B,294,91,,merged,Classen2013_FTS
+W2097902041,2007,Multi-level feature trees: A pragmatic approach to managing highly complex product families,Requirements Engineering,10.1007/s00766-007-0046-0,backward,A,90,66,IC3,included,Reiser2007_MultiLevelFeatureTrees
+W3141252252,2007,Product Line Implementation using Aspect-Oriented and Model-Driven Software Development,SPLC,10.1109/spline.2007.23,manual,B,256,131,IC2,merged,Ziadi2003_UMLProfile
+W2169850657,2007,Restructuring Variability in Software Product Lines using Concept Analysis of Product Configurations,CSMR,10.1109/csmr.2007.40,automatic,B,58,47,,merged,Ryssel2011_FCA
+W1972612110,2007,Safe composition of product lines,GPCE,10.1145/1289971.1289989,manual,A,263,190,IC2+IC5,included,Thaker2007_SafeComposition
+W2500697748,2007,Software product lines in action - the best industrial practice in product line engineering,Springer eBooks,10.1007/978-3-540-71437-8,automatic,B,951,541,IC2+IC5,included,Linden2007_SPLInAction
+W2050625311,2007,Verifying feature models using OWL,J. Web Semant.,10.1016/j.websem.2006.11.006,automatic,A,138,90,,merged,Sun2005_FormalSemantics
+W1586175325,2008,A BDD-Based Approach to Verifying Clone-Enabled Feature Models' Constraints and Customization,ICSR,10.1007/978-3-540-68073-4_18,manual,A,44,38,,merged,Czarnecki2005_CardinalityFMs
+W2105035644,2008,Adding Standardized Variability to Domain Specific Languages,SPLC,10.1109/splc.2008.25,manual,A,280,202,IC2,included,Haugen2008_CVL
+W1975522407,2008,Agile product line planning: A collaborative approach and a case study,J. Syst. Softw.,10.1016/j.jss.2007.10.028,automatic,B,103,50,IC5,excluded,"EC3: agile product line process, no new feature model concept"
+W2105519143,2008,An Approach for Developing Service Oriented Product Lines,SPLC,10.1109/splc.2008.34,manual,B,72,35,,merged,Mietzner2009_SaaS
+W2157356427,2008,An Exploratory Study of Information Retrieval Techniques in Domain Analysis,SPLC,10.1109/splc.2008.18,manual,A,150,95,,merged,Weston2009_ArborCraft
+W2155912669,2008,Applying Software Product Lines to Build Autonomic Pervasive Systems,SPLC,10.1109/splc.2008.13,manual,A,75,42,,merged,Cetina2009_RuntimeVariability
+W2065646798,2008,Aspectual Feature Modules,IEEE Transactions on Software Engineering,10.1109/tse.2007.70770,backward,B,193,88,IC3,included,Apel2008_AspectualFeatureModules
+W110774038,2008,Automated Analysis of Feature Models Using Atomic Sets.,,,backward,A,85,65,IC3,included,Segura2008_AtomicSets
+W2160332621,2008,Automated Diagnosis of Product-Line Configuration Errors in Feature Models,SPLC,10.1109/splc.2008.16,manual,A,174,122,IC2+IC4,included,White2008_ConfigurationDiagnosis
+W1968830561,2008,Automated error analysis for the agilization of feature modeling,J. Syst. Softw.,10.1016/j.jss.2007.10.030,automatic,A,184,145,IC2+IC4+IC5,included,Trinidad2008_ErrorAnalysis
+W2171570823,2008,Constructing Interaction Test Suites for Highly-Configurable Systems in the Presence of Constraints: A Greedy Approach,IEEE Trans. Software Eng.,10.1109/tse.2008.50,automatic,B,368,121,IC2,included,Cohen2008_ConstrainedCIT
+W1983993607,2008,Dynamic Software Product Lines,Computer,10.1109/mc.2008.123,automatic,B,496,257,IC2+IC5,included,Hallsteinsen2008_DSPL
+W1569040469,2008,Dynamically Adaptive Systems are Product Lines too: Using Model-Driven Techniques to Capture Dynamic Variability of Adaptive Systems,Lancaster EPrints (Lancaster University),,backward,A,91,39,,merged,Morin2009_ModelsAtRuntime
+W2151338677,2008,Efficient compilation techniques for large scale feature models,GPCE,10.1145/1449913.1449918,manual,A,160,134,IC2,included,Mendonca2008_BDDCompilation
+W1983392476,2008,Evaluating formal properties of feature diagram languages,IET Softw.,10.1049/iet-sen:20070055,automatic,A,84,59,,merged,Schobbens2007_VFD
+W1952332000,2008,Evolving software product lines with aspects: an empirical study on design stability,ICSE,10.1145/1368088.1368124,automatic,B,407,171,IC2,merged,Kiczales1997_AOP
+W2163351999,2008,Extracting and Modeling Product Line Functional Requirements,RE,10.1109/re.2008.49,automatic,A,109,42,,merged,Weston2009_ArborCraft
+W2294168344,2008,FAMA Framework,SPLC,10.1109/splc.2008.50,manual,A,115,89,,merged,Benavides2007_FaMa
+W2138615245,2008,FeatureMapper: mapping features to models,ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion),10.1145/1370175.1370199,backward,A,213,160,IC2,included,Heidenreich2008_FeatureMapper
+W2171002355,2008,Granularity in software product lines,ICSE,10.1145/1368088.1368131,automatic,B,577,338,IC1+IC2,included,Kästner2008_CIDE
+W2162739315,2008,Guidelines for conducting and reporting case study research in software engineering,Empirical Software Engineering,10.1007/s10664-008-9102-8,backward,,6141,120,IC2,excluded,"EC5: general foundation or research method, not specific to variability"
+W3148125709,2008,Modeling and Building Software Product Lines with Pure: : Variants,SPLC,10.1109/splc.2008.53,manual,B,99,66,,merged,Beuche2004_PureVariants
+W2120119918,2008,Modeling and Model Checking Software Product Lines,FMOODS,10.1007/978-3-540-68863-1_8,automatic,B,195,133,IC2,merged,Classen2013_FTS
+W2032947511,2008,On the modularity of feature interactions,GPCE,10.1145/1449913.1449919,manual,B,90,33,,merged,Kastner2009_OptionalFeature
+W2160998628,2008,Sample Spaces and Feature Models: There and Back Again,SPLC,10.1109/splc.2008.49,manual,A,132,112,IC2,included,Czarnecki2008_ProbabilisticFMs
+W2163809353,2008,The Product Line Hall of Fame,SPLC,10.1109/splc.2008.56,manual,B,44,37,IC5,merged,Flores2012_GeneralMotors
+W2117352154,2008,Type-Checking Software Product Lines - A Formal Approach,ASE,10.1109/ase.2008.36,automatic,B,135,88,,merged,Thaker2007_SafeComposition
+W2156879585,2008,Using Feature Diagrams with Context Variability to Model Multiple Product Lines for Software Supply Chains,SPLC,10.1109/splc.2008.15,manual,A,177,131,IC2,included,Hartmann2008_ContextVariability
+W2163885828,2008,Visual Tool Support for Configuring and Understanding Software Product Lines,SPLC,10.1109/splc.2008.32,manual,B,65,48,IC3,included,Botterweck2008_Visualization
+W159649949,2008,Visualizing Software Product Line Variabilities in Source Code.,Software Product Lines,,backward,A,74,52,,merged,Botterweck2008_Visualization
+W2026702834,2008,VxBPEL: Supporting variability for Web services in BPEL,Information and Software Technology,10.1016/j.infsof.2007.12.002,backward,B,141,37,,merged,Mietzner2009_SaaS
+W2164414043,2008,What’s in a Feature: A Requirements Engineering Perspective,Springer eBooks,10.1007/978-3-540-78743-3_2,backward,,204,98,IC3,included,Classen2008_WhatsInAFeature
+W1480909796,2008,Z3: An Efficient SMT Solver,Lecture Notes in Computer Science,10.1007/978-3-540-78800-3_24,backward,,11050,116,IC2,excluded,"EC5: general foundation or research method, not specific to variability"
+W1588148948,2009,A decade of scoping: a survey,Publikationsdatenbank der Fraunhofer-Gesellschaft (Fraunhofer-Gesellschaft),,backward,B,39,28,,merged,Schmid2002_Scoping
+W1577699866,2009,A framework for constructing semantically composable feature models from natural language requirements,Lancaster EPrints (Lancaster University),,backward,A,146,120,IC2,included,Weston2009_ArborCraft
+W2141571517,2009,A systematic review of domain analysis solutions for product lines,J. Syst. Softw.,10.1016/j.jss.2009.06.048,automatic,B,80,37,IC5,excluded,"EC3: secondary study, no new concept"
+W97147169,2009,Abductive Reasoning and Automated Analysis of Feature Models: How are they connected?.,,10.13140/2.1.4955.0400,backward,A,63,45,,merged,Trinidad2008_ErrorAnalysis
+W2072325005,2009,An Overview of Feature-Oriented Software Development,J. Object Technol.,10.5381/jot.2009.8.5.c5,automatic,B,546,265,IC2+IC5,included,Apel2009_FOSDOverview
+W2050620774,2009,Applying semantic web technology to feature modeling,SAC,10.1145/1529282.1529563,automatic,A,58,37,,merged,Wang2005_SemanticWeb
+W1876425992,2009,Automated reasoning for multi-step feature model configuration problems,Deposito de Investigacion Universidad de Sevilla (University of Seville),,backward,A,95,73,IC3,included,White2009_MultiStep
+W2045261170,2009,Autonomic Computing through Reuse of Variability Models at Runtime: The Case of Smart Homes,Computer,10.1109/mc.2009.309,automatic,A,182,61,IC3,included,Cetina2009_RuntimeVariability
+W1509538264,2009,Composing Feature Models,SLE,10.1007/978-3-642-12107-4_6,automatic,A,113,91,IC2,included,Acher2009_ComposingFMs
+W2151823662,2009,Dead or Alive: finding zombie features in the Linux kernel,Feature-oriented software development,10.1145/1629716.1629732,backward,B,72,59,,merged,Tartler2011_FeatureConsistency
+W2221181829,2009,Efficient Reasoning Techniques for Large Scale Feature Models,UWSpace (University of Waterloo),,backward,A,75,55,,merged,Mendonca2008_BDDCompilation
+W2164024695,2009,"FEATUREHOUSE: Language-independent, automated software composition",ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion),10.1109/icse.2009.5070523,backward,,288,156,IC2,included,Apel2009_FeatureHouse
+W2153690411,2009,FeatureIDE: A tool framework for feature-oriented software development,ICSE,10.1109/icse.2009.5070568,automatic,B,296,191,IC2,merged,Thum2014_FeatureIDE
+W1487065657,2009,Formal modelling of feature configuration workflows,Repository of the University of Namur,,backward,A,73,57,IC3,included,Hubaux2009_ConfigurationWorkflows
+W2110986222,2009,From software product lines to software ecosystems,Software Product Lines,,backward,B,626,73,IC3,included,Bosch2009_SoftwareEcosystems
+W2142960988,2009,Model Checking of Domain Artifacts in Product Line Engineering,ASE,10.1109/ase.2009.16,automatic,B,173,116,IC2,merged,Classen2013_FTS
+W2197438345,2009,Modeling Context and Dynamic Adaptations with Feature Models,HAL,,backward,A,71,30,,merged,Morin2009_ModelsAtRuntime
+W2089281324,2009,Models@ Run.time to Support Dynamic Adaptation,Computer,10.1109/mc.2009.327,backward,B,447,51,IC3,included,Morin2009_ModelsAtRuntime
+W1500581803,2009,On the impact of the optional feature problem: analysis and case studies,Software Product Lines,,backward,B,128,75,IC5,included,Kastner2009_OptionalFeature
+W2104208948,2009,Reasoning about edits to feature models,ICSE,10.1109/icse.2009.5070526,automatic,A,445,326,IC1+IC2+IC5,included,Thum2009_ReasoningAboutEditsToFMs
+W2060555016,2009,S.P.L.O.T.: software product lines online tools,OOPSLA Companion,10.1145/1639950.1640002,automatic,A,465,353,IC2+IC5,included,Mendonca2009_SPLOT
+W1710690747,2009,SAT-based analysis of feature models is easy,Software Product Lines,,backward,A,357,271,IC2+IC4+IC5,included,Mendonca2009_SATIsEasy
+W2137445391,2009,Selecting highly optimal architectural feature sets with Filtered Cartesian Flattening,Journal of Systems and Software,10.1016/j.jss.2009.02.011,backward,,148,120,IC2,included,White2009_FCF
+W1724911828,2009,Supplier independent feature modelling,Software Product Lines,,backward,A,45,41,,merged,Hartmann2008_ContextVariability
+W108829704,2009,Using First Order Logic to Validate Feature Model.,Variability Modelling of Software-Intensive Systems,,backward,A,35,30,IC4,merged,Mannion2002_FirstOrderLogic
+W1901527989,2009,Variability management in software product lines: a systematic review,University of Limerick Institutional Repository (University of Limerick),10.34961/678,backward,B,302,193,IC2+IC5,included,Chen2009_VMSLR
+W2036068991,2009,Variability modeling to support customization and deployment of multi-tenant-aware Software as a Service applications,PESOS@ICSE,10.1109/pesos.2009.5068815,automatic,A,225,51,IC3,included,Mietzner2009_SaaS
+W2121771606,2009,Virtual Separation of Concerns - A Second Chance for Preprocessors,J. Object Technol.,10.5381/jot.2009.8.6.c5,automatic,B,121,79,,merged,Apel2009_FOSDOverview
+W26962075,2010,A Formal Semantics for Decision-oriented Variability Modeling with DOPLER.,Variability Modelling of Software-Intensive Systems,,backward,A,24,23,,merged,Dhungana2011_DOPLER
+W131537915,2010,A Preliminary Review on the Application of Feature Diagrams in Practice,Repository of the University of Namur,,backward,A,50,37,IC5,merged,Berger2013_IndustrialSurvey
+W2135467250,2010,A Theory of Software Product Line Refinement,ICTAC,10.1007/978-3-642-14808-8_2,automatic,B,19,18,,merged,Borba2012_RefinementTheory
+W2042697476,2010,A model-driven traceability framework for software product lines,Softw. Syst. Model.,10.1007/s10270-009-0120-9,automatic,B,147,61,IC3,included,Anquetil2010_Traceability
+W2154535415,2010,A systematic review of domain analysis tools,Inf. Softw. Technol.,10.1016/j.infsof.2009.05.001,automatic,B,125,60,IC5,excluded,"EC3: tool survey, no new concept"
+W2146146776,2010,An analysis of the variability in forty preprocessor-based software product lines,ICSE (1),10.1145/1806799.1806819,automatic,B,383,263,IC2,included,Liebig2010_FortyProductLines
+W2121200649,2010,"Author manuscript, published in ""INFORSID 2010, Marseille: France (2010)"" Criteria for the verification of feature models",HAL,,backward,A,17,17,,merged,Seidl2014_HyperFMs
+W1552525409,2010,Automated Incremental Pairwise Testing of Software Product Lines,SPLC,10.1007/978-3-642-15579-6_14,manual,B,173,122,IC2+IC5,merged,Perrouin2010_TWiseTestCaseGeneration
+W2144368431,2010,Automated Test Data Generation on the Analyses of Feature Models: A Metamorphic Testing Approach,ICST,10.1109/icst.2010.20,automatic,A,59,23,,merged,Segura2012_BeTTy
+W2128967738,2010,Automated analysis of feature models 20 years later: A literature review,Inf. Syst.,10.1016/j.is.2010.01.001,automatic,A,1511,1103,IC2+IC4+IC5,included,Benavides2010_AAFM20yearsSLR
+W2172225938,2010,Automated and Scalable T-wise Test Case Generation Strategies for Software Product Lines,ICST,10.1109/icst.2010.43,automatic,B,268,182,IC1+IC2+IC5,included,Perrouin2010_TWiseTestCaseGeneration
+W2137152489,2010,Automated diagnosis of feature model configurations,J. Syst. Softw.,10.1016/j.jss.2010.02.017,automatic,A,121,78,IC2,merged,White2008_ConfigurationDiagnosis
+W1500314387,2010,Automating the Configuration of Multi Software Product Lines.,Variability Modelling of Software-Intensive Systems,,backward,B,82,64,,merged,Holl2012_MultiProductLines
+W2087603131,2010,Combining Service-Orientation with Product Line Engineering,IEEE Softw.,10.1109/ms.2010.30,automatic,B,71,35,,merged,Mietzner2009_SaaS
+W1843105598,2010,Comparing Approaches to Implement Feature Model Composition,ECMFA,10.1007/978-3-642-13595-8_3,automatic,A,82,64,,merged,Acher2009_ComposingFMs
+W1949851419,2010,Delta-Oriented Programming of Software Product Lines,SPLC,10.1007/978-3-642-15579-6_6,manual,B,474,274,IC1+IC2+IC5,included,Schaefer2010_DOP
+W2167803304,2010,Evaluating a Textual Feature Modelling Language: Four Industrial Case Studies,SLE,10.1007/978-3-642-19440-5_23,automatic,A,23,19,,merged,Classen2011_TVL
+W2020799390,2010,EvoFM: feature-driven planning of product-line evolution,PLEASE@ICSE,10.1145/1808937.1808941,automatic,A,52,46,IC3,included,Botterweck2010_EvoFM
+W1547743088,2010,Evolution of the Linux Kernel Variability Model,SPLC,10.1007/978-3-642-15579-6_10,manual,A,197,148,IC2,included,Lotufo2010_LinuxEvolution
+W2021626639,2010,Flexible and scalable consistency checking on product line variability models,ASE,10.1145/1858996.1859009,automatic,A,82,52,,merged,Heidenreich2008_FeatureMapper
+W2602076418,2010,"Introducing TVL, a Text-based Feature Modelling Language",Repository of the University of Namur,,backward,A,39,32,,merged,Classen2011_TVL
+W1546787368,2010,Mapping Extended Feature Models to Constraint Logic Programming over Finite Domains,SPLC,10.1007/978-3-642-15579-6_20,manual,A,63,48,IC3,included,Karatas2010_ExtendedFMs
+W2093944715,2010,Model Counting in Product Configuration,Electronic Proceedings in Theoretical Computer Science,10.4204/eptcs.29.5,backward,B,51,30,IC3,included,Kubler2010_ModelCounting
+W2130195901,2010,Model checking lots of systems: efficient verification of temporal properties in software product lines,ICSE (1),10.1145/1806799.1806850,automatic,B,426,254,IC1+IC2+IC5,included,Classen2010_TemporalPropertiesSPLs
+W1972212434,2010,Requirements engineering for software product lines: A systematic literature review,Inf. Softw. Technol.,10.1016/j.infsof.2010.03.014,automatic,B,217,75,IC5,excluded,"EC3: secondary study, no new concept"
+W1604080951,2010,Stratified Analytic Hierarchy Process: Prioritization and Selection of Software Features,SPLC,10.1007/978-3-642-15579-6_21,manual,,72,44,,merged,Soltani2012_NonFunctionalConfiguration
+W30803841,2010,The Variability Model of The Linux Kernel.,Variability Modelling of Software-Intensive Systems,,backward,A,154,126,IC2,merged,Berger2010_SystemsSoftware
+W1999214372,2010,Type safety for feature-oriented product lines,Autom. Softw. Eng.,10.1007/s10515-010-0066-8,automatic,B,139,96,,merged,Thaker2007_SafeComposition
+W1995568418,2010,TypeChef: toward type checking #ifdef variability in C,FOSD,10.1145/1868688.1868693,manual,B,128,70,,merged,Kastner2011_VariabilityAwareParsing
+W2098345837,2010,Using symbolic evaluation to understand behavior in configurable software systems,ICSE (1),10.1145/1806799.1806864,automatic,B,138,64,,merged,Meinicke2016_ConfigurationComplexity
+W2123763923,2010,Variability modeling in the real: a perspective from the operating systems domain,ASE,10.1145/1858996.1859010,automatic,A,193,159,IC2+IC5,included,Berger2010_SystemsSoftware
+W2076668726,2011,#ifdef confirmed harmful: Promoting understandable software variation,VL/HCC,10.1109/vlhcc.2011.6070391,automatic,B,76,44,,merged,Feigenspan2013_BackgroundColors
+W1985905700,2011,A comparison of decision modeling approaches in product lines,VaMoS,10.1145/1944892.1944907,manual,A,175,142,IC2,included,Schmid2011_DecisionModeling
+W2047652750,2011,A domain-specific language for managing feature models,SAC,10.1145/1982185.1982473,automatic,A,41,34,IC4,merged,Acher2013_FAMILIAR
+W2136382849,2011,A formal semantics for feature cardinalities in feature diagrams,VaMoS,10.1145/1944892.1944902,manual,A,56,50,,merged,Czarnecki2005_CardinalityFMs
+W2013108033,2011,A genetic algorithm for optimized feature selection with resource constraints in software product lines,J. Syst. Softw.,10.1016/j.jss.2011.06.026,automatic,B,234,135,IC2,included,Guo2011_GAFES
+W2051945152,2011,A study of non-Boolean constraints in variability models of an embedded operating system,SPLC Workshops,10.1145/2019136.2019139,manual,A,53,44,,merged,Berger2010_SystemsSoftware
+W2075699551,2011,A survey of combinatorial testing,ACM Computing Surveys,10.1145/1883612.1883618,backward,,871,111,IC2,merged,Kuhn2004_FaultInteractions
+W2008347524,2011,A systematic mapping study of software product lines testing,Inf. Softw. Technol.,10.1016/j.infsof.2010.12.003,automatic,B,264,133,IC2+IC5,merged,CarmoMachado2014_SPLTestingSLR
+W2090526358,2011,A systematic review of evaluation of variability management approaches in software product lines,Inf. Softw. Technol.,10.1016/j.infsof.2010.12.006,automatic,B,304,187,IC2+IC5,merged,Chen2009_VMSLR
+W2019477184,2011,A text-based approach to feature modelling: Syntax and semantics of TVL,Sci. Comput. Program.,10.1016/j.scico.2010.10.005,automatic,A,206,159,IC2,included,Classen2011_TVL
+W2135525750,2011,Abstract Features in Feature Modeling,SPLC,10.1109/splc.2011.53,manual,A,183,142,IC2,included,Thum2011_AbstractFeatures
+W2076540765,2011,Adopting software product lines: A systematic mapping study,EASE,10.1049/ic.2011.0002,automatic,B,44,26,IC5,merged,Bosch2002_Maturity
+W2071867879,2011,Analyzing the Source Code of Multiple Software Variants for Reuse Potential,Working Conference on Reverse Engineering (WCRE),10.1109/wcre.2011.44,backward,B,74,41,,merged,Ziadi2012_FeatureIdentification
+W2003113483,2011,Analyzing the discipline of preprocessor annotations in 30 million lines of C code,AOSD,10.1145/1960275.1960299,automatic,B,169,92,,merged,Liebig2010_FortyProductLines
+W2001932992,2011,Assessing the maintainability of software product line feature models using structural metrics,Softw. Qual. J.,10.1007/s11219-010-9127-2,automatic,A,165,111,IC2,included,Bagheri2011_StructuralMetrics
+W2104718900,2011,Configuration of Multi Product Lines by Bridging Heterogeneous Variability Modeling Approaches,SPLC,10.1109/splc.2011.22,manual,A,46,39,,merged,Holl2012_MultiProductLines
+W2049497188,2011,Detection of feature interactions using feature-aware verification,ASE,10.1109/ase.2011.6100075,automatic,B,170,114,IC2,merged,Thum2014_AnalysisStrategies
+W2048399333,2011,Extraction of feature models from formal contexts,SPLC Workshops,10.1145/2019136.2019141,manual,A,117,98,IC3,included,Ryssel2011_FCA
+W2403286830,2011,Feature Model Debugging based on Description Logic Reasoning.,NPARC,,backward,A,34,31,,merged,Wang2005_SemanticWeb
+W1576863229,2011,"Feature and Meta-Models in Clafer: Mixed, Specialized, and Coupled",Lecture Notes in Computer Science,10.1007/978-3-642-19440-5_7,backward,,137,84,,merged,Bak2016_Clafer
+W2009982135,2011,"Feature consistency in compile-time-configurable system software: facing the linux 10, 000 feature problem",EuroSys,10.1145/1966445.1966451,automatic,B,247,159,IC2,included,Tartler2011_FeatureConsistency
+W2125427359,2011,"Feature interactions, products, and composition",GPCE,10.1145/2047862.2047867,manual,B,88,27,,merged,Kastner2009_OptionalFeature
+W2023396576,2011,Investigating the safe evolution of software product lines,GPCE,10.1145/2047862.2047869,manual,A,64,54,IC3,included,Neves2011_SafeEvolution
+W1979496811,2011,Language-Independent and Automated Software Composition: The FeatureHouse Experience,IEEE Transactions on Software Engineering,10.1109/tse.2011.120,backward,,154,96,,merged,Apel2009_FeatureHouse
+W1965452679,2011,MoSo-PoLiTe: tool support for pairwise and model-based software product line testing,VaMoS,10.1145/1944892.1944901,manual,A,66,50,,merged,Perrouin2010_TWiseTestCaseGeneration
+W2027600005,2011,Multi-dimensional variability modeling,VaMoS,10.1145/1944892.1944894,manual,A,95,81,IC3,included,Rosenmuller2011_MultiDimensional
+W2116907335,2011,On-demand feature recommendations derived from mining public product descriptions,ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion),10.1145/1985793.1985819,backward,A,176,47,,merged,Davril2013_InformalDescriptions
+W2140871157,2011,PACOGEN: Automatic Generation of Pairwise Test Configurations from Feature Models,ISSRE,10.1109/issre.2011.31,automatic,A,81,52,IC5,merged,Perrouin2010_TWiseTestCaseGeneration
+W4237212741,2011,Properties of Realistic Feature Models Make Combinatorial Testing of Product Lines Feasible,MoDELS,10.1007/978-3-642-24485-8_47,automatic,A,153,112,IC2,merged,Johansen2012_ICPL
+W2026947155,2011,Reducing combinatorics in testing product lines,AOSD,10.1145/1960275.1960284,automatic,B,178,106,IC2,merged,Thum2014_AnalysisStrategies
+W2157771728,2011,Reverse engineering feature models,ICSE,10.1145/1985793.1985856,automatic,A,374,291,IC2+IC4,included,She2011_ReverseEngineering
+W2062483738,2011,Slicing feature models,ASE,10.1109/ase.2011.6100089,automatic,A,92,76,IC3,included,Acher2011_Slicing
+W2105438268,2011,Software product line testing - A systematic mapping study,Inf. Softw. Technol.,10.1016/j.infsof.2010.05.011,automatic,B,379,205,IC2+IC5,merged,CarmoMachado2014_SPLTestingSLR
+W2158809056,2011,Supporting multiple perspectives in feature-based configuration,Software & Systems Modeling,10.1007/s10270-011-0220-1,backward,,67,57,,merged,Hubaux2009_ConfigurationWorkflows
+W2167672803,2011,Symbolic model checking of software product lines,ICSE,10.1145/1985793.1985838,automatic,B,260,166,IC2,merged,Classen2013_FTS
+W2396923852,2011,TRANSFORMING ATTRIBUTE AND CLONE-ENABLED FEATURE MODELS INTO CONSTRAINT PROGRAMS OVER FINITE DOMAINS,International Conference on Evaluation of Novel Approaches to Software Engineering,10.5220/0003509301880199,backward,A,42,32,,merged,Karatas2010_ExtendedFMs
+W2016954568,2011,The Choice Calculus: A Representation for Software Variation,ACM Transactions on Software Engineering and Methodology,10.1145/2063239.2063245,backward,,152,72,IC3,included,Erwig2011_ChoiceCalculus
+W2033803742,2011,The DOPLER meta-tool for decision-oriented variability modeling: a multiple case study,Autom. Softw. Eng.,10.1007/s10515-010-0076-6,automatic,A,226,177,IC2,included,Dhungana2011_DOPLER
+W1981271663,2011,Using background colors to support program comprehension in software product lines,EASE,10.1049/ic.2011.0008,automatic,B,59,30,,merged,Feigenspan2013_BackgroundColors
+W2009093319,2011,Variability-aware parsing in the presence of lexical macros and conditional compilation,OOPSLA,10.1145/2048066.2048128,automatic,B,313,185,IC2,included,Kastner2011_VariabilityAwareParsing
+W2079105093,2012,A robust approach for variability extraction from the Linux build system,SPLC (1),10.1145/2362536.2362544,manual,B,108,78,,merged,Tartler2011_FeatureConsistency
+W2105454386,2012,A survey on software product line testing,SPLC (1),10.1145/2362536.2362545,manual,B,123,85,IC5,merged,CarmoMachado2014_SPLTestingSLR
+W2075161804,2012,A systematic review and an expert survey on capabilities supporting multi product lines,Inf. Softw. Technol.,10.1016/j.infsof.2012.02.002,automatic,B,173,118,IC2+IC5,included,Holl2012_MultiProductLines
+W2080256880,2012,A systematic review of quality attributes and measures for software product lines,Softw. Qual. J.,10.1007/s11219-011-9146-7,automatic,B,101,33,IC5,merged,Soltani2012_NonFunctionalConfiguration
+W1975520397,2012,A theory of software product line refinement,Theor. Comput. Sci.,10.1016/j.tcs.2012.01.031,automatic,B,86,71,IC3,included,Borba2012_RefinementTheory
+W2115910430,2012,An algorithm for generating t-wise covering arrays from large feature models,SPLC (1),10.1145/2362536.2362547,manual,A,278,214,IC2+IC5,included,Johansen2012_ICPL
+W2047527986,2012,Automated planning for feature model configuration based on functional and non-functional requirements,SPLC (1),10.1145/2362536.2362548,manual,A,83,59,IC3,included,Soltani2012_NonFunctionalConfiguration
+W2156843723,2012,BeTTy: benchmarking and testing on the automated analysis of feature models,VaMoS,10.1145/2110147.2110155,manual,A,131,109,IC2,included,Segura2012_BeTTy
+W1968750701,2012,Building Dynamic Software Product Lines,Computer,10.1109/mc.2012.332,automatic,B,137,83,,merged,Hallsteinsen2008_DSPL
+W2108501365,2012,CVL: common variability language,SPLC (2),10.1145/2364412.2364462,manual,A,99,51,,merged,Haugen2008_CVL
+W1973975758,2012,Co-evolution of models and feature mapping in software product lines,SPLC (1),10.1145/2362536.2362550,manual,B,94,75,,merged,Passos2016_Coevolution
+W2125398918,2012,Cool features and tough decisions: a comparison of variability modeling approaches,VaMoS,10.1145/2110147.2110167,manual,A,411,333,IC2+IC5,included,Czarnecki2012_CoolFeatures
+W2157911410,2012,Dynamic configuration management of cloud-based applications,SPLC (2),10.1145/2364412.2364441,manual,A,68,36,,merged,Mietzner2009_SaaS
+W2082834540,2012,Efficient synthesis of feature models,SPLC (1),10.1145/2362536.2362553,manual,A,80,67,,merged,Czarnecki2007_LogicsBackAgain
+W90855943,2012,Evolutionary Search-Based Test Generation for Software Product Line Feature Models,CAiSE,10.1007/978-3-642-31095-9_40,automatic,A,113,84,IC2,merged,Henard2014_Similarity
+W4291213652,2012,Experimentation in Software Engineering,Springer eBooks,10.1007/978-3-642-29044-2,backward,,6494,151,IC2,excluded,"EC5: general foundation or research method, not specific to variability"
+W1976124035,2012,Feature Identification from the Source Code of Product Variants,Euromicro Conference on Software Maintenance and Reengineering (CSMR),10.1109/csmr.2012.52,backward,B,124,87,IC3,included,Ziadi2012_FeatureIdentification
+W2040369262,2012,Feature Location in a Collection of Product Variants,WCRE,10.1109/wcre.2012.24,automatic,,91,49,,merged,Ziadi2012_FeatureIdentification
+W15592756,2012,Feature Model Differences,CAiSE,10.1007/978-3-642-31095-9_41,automatic,A,43,33,,merged,Burdek2016_FMDifferences
+W2165210986,2012,Formalizing interactive staged feature model configuration,J. Softw. Evol. Process.,10.1002/smr.534,automatic,A,39,35,,merged,Hubaux2009_ConfigurationWorkflows
+W1842210354,2012,Integration Testing of Software Product Lines Using Compositional Symbolic Execution,FASE,10.1007/978-3-642-28872-2_19,automatic,B,67,46,,merged,Nguyen2014_VariabilityAwareExecution
+W2012407935,2012,Mega-scale product line engineering at General Motors,SPLC (1),10.1145/2362536.2362571,manual,B,82,61,IC3,included,Flores2012_GeneralMotors
+W1987519845,2012,Modelling and multi-objective optimization of quality attributes in variability-rich software,,10.1145/2420942.2420944,backward,A,77,52,,merged,Soltani2012_NonFunctionalConfiguration
+W2062601244,2012,On extracting feature models from product descriptions,VaMoS,10.1145/2110147.2110153,manual,A,175,138,IC2+IC4,included,Acher2012_ProductDescriptions
+W2071160808,2012,Pairwise testing for software product lines: comparison of two approaches,Softw. Qual. J.,10.1007/s11219-011-9160-9,automatic,B,152,114,IC2+IC5,merged,Perrouin2010_TWiseTestCaseGeneration
+W3145442896,2012,Predicting performance via automated feature-interaction detection,ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion),10.1109/icse.2012.6227196,backward,B,255,97,,merged,Siegmund2012_SPLConqueror
+W1531945154,2012,Reverse Engineering Feature Models with Evolutionary Algorithms: An Exploratory Study,SSBSE,10.1007/978-3-642-33119-0_13,automatic,A,66,58,,merged,LopezHerrejon2015_SearchBasedRE
+W1968560832,2012,SPL Conqueror: Toward optimization of non-functional properties in software product lines,Softw. Qual. J.,10.1007/s11219-011-9152-9,automatic,B,258,167,IC2+IC5,included,Siegmund2012_SPLConqueror
+W2063971482,2012,Separation of concerns in feature modeling: support and applications,AOSD,10.1145/2162049.2162051,automatic,A,55,45,,merged,Acher2011_Slicing
+W2071936358,2012,Service-Oriented Dynamic Software Product Lines,Computer,10.1109/mc.2012.289,automatic,A,82,43,,merged,Mietzner2009_SaaS
+W1983306745,2012,Shared Execution for Efficiently Testing Product Lines,ISSRE,10.1109/issre.2012.23,automatic,B,70,45,,merged,Nguyen2014_VariabilityAwareExecution
+W2144896643,2012,Software diversity: state of the art and perspectives,International Journal on Software Tools for Technology Transfer,10.1007/s10009-012-0253-y,backward,,216,126,IC2,merged,Svahnberg2005_RealizationTaxonomy
+W2147671787,2012,SuperC: parsing all of C by taming the preprocessor,PLDI,10.1145/2254064.2254103,automatic,B,151,72,,merged,Kastner2011_VariabilityAwareParsing
+W2094819373,2012,Toward variability-aware testing,FOSD,10.1145/2377816.2377817,manual,B,81,53,,merged,Nguyen2014_VariabilityAwareExecution
+W2070929035,2012,Type checking annotation-based product lines,ACM Trans. Softw. Eng. Methodol.,10.1145/2211616.2211617,automatic,B,202,148,IC2,merged,Thaker2007_SafeComposition
+W2048090943,2012,Variability in quality attributes of service-based software systems: A systematic literature review,Information and Software Technology,10.1016/j.infsof.2012.08.010,backward,B,111,19,IC5,merged,Soltani2012_NonFunctionalConfiguration
+W2042283700,2012,Visualization of variability and configuration options,Int. J. Softw. Tools Technol. Transf.,10.1007/s10009-012-0252-z,automatic,B,39,28,,merged,Botterweck2008_Visualization
+W2170167679,2013,A Study of Variability Models and Languages in the Systems Software Domain,IEEE Trans. Software Eng.,10.1109/tse.2013.34,automatic,A,221,183,IC2,merged,Berger2010_SystemsSoftware
+W1512360405,2013,A Survey of Feature Location Techniques,"Domain Engineering, Product Lines, Languages, and Conceptual Models",10.1007/978-3-642-36654-3_2,automatic,,188,80,,merged,Assuncao2017_ReengineeringMapping
+W2156062547,2013,A survey of variability modeling in industrial practice,VaMoS,10.1145/2430502.2430513,manual,A,481,385,IC1+IC2+IC5,included,Berger2013_IndustrialSurvey
+W2061820815,2013,A systematic analysis of textual variability modeling languages,SPLC,10.1145/2491627.2491652,manual,A,62,50,IC3,included,Eichelberger2013_TextualAnalysis
+W2042289462,2013,A systematic mapping study on software product line evolution: From legacy system reengineering to product line refactoring,Sci. Comput. Program.,10.1016/j.scico.2012.05.003,automatic,B,165,102,IC2+IC5,merged,Svahnberg1999_SPLEvolution
+W2154151876,2013,An Exploratory Study of Cloning in Industrial Software Product Lines,CSMR,10.1109/csmr.2013.13,automatic,B,326,179,IC2+IC5,included,Dubinsky2013_Cloning
+W2003695343,2013,An Ontological Rule-Based Approach for Analyzing Dead and False Optional Features in Feature Models,CLEI Selected Papers,10.1016/j.entcs.2014.01.023,automatic,A,46,38,,merged,Wang2005_SemanticWeb
+W4245329948,2013,Automated diagnosis of software configuration errors,ICSE,10.1109/icse.2013.6606577,automatic,B,117,16,,merged,Xu2015_TooManyKnobs
+W986747554,2013,Breathing Ontological Knowledge Into Feature Model Management,HAL,,forward,A,15,11,IC4,merged,She2011_ReverseEngineering
+W4205370549,2013,CVL: common variability language,SPLC,10.1145/2491627.2493899,manual,A,71,51,,merged,Haugen2008_CVL
+W1965717968,2013,Cardinality-based feature models with constraints: a pragmatic approach,SPLC,10.1145/2491627.2491638,manual,A,60,37,,merged,Czarnecki2005_CardinalityFMs
+W1979037869,2013,Clafer tools for product line engineering,SPLC Workshops,10.1145/2499777.2499779,manual,A,84,52,,merged,Bak2016_Clafer
+W1967447602,2013,Coevolution of variability models and related artifacts: a case study from the Linux kernel,SPLC,10.1145/2491627.2491628,manual,A,76,61,,merged,Passos2016_Coevolution
+W2038013407,2013,Combining service-orientation and software product line engineering: A systematic mapping study,Inf. Softw. Technol.,10.1016/j.infsof.2013.05.006,automatic,B,50,23,IC5,merged,Mietzner2009_SaaS
+W2053327450,2013,Do background colors improve program comprehension in the #ifdef hell?,Empir. Softw. Eng.,10.1007/s10664-012-9208-x,automatic,,141,58,IC3,included,Feigenspan2013_BackgroundColors
+W2154809872,2013,Does the discipline of preprocessor annotations matter?: a controlled experiment,GPCE,10.1145/2517208.2517215,manual,B,47,20,,merged,Feigenspan2013_BackgroundColors
+W2129874612,2013,Exploring feature interactions in the wild: the new feature-interaction challenge,FOSD,10.1145/2528265.2528267,manual,,110,61,,merged,Kastner2009_OptionalFeature
+W2093810051,2013,FAMILIAR: A domain-specific language for large scale management of feature models,Sci. Comput. Program.,10.1016/j.scico.2012.12.004,automatic,A,246,184,IC2,included,Acher2013_FAMILIAR
+W105563407,2013,Feature Location in a Collection of Software Product Variants Using Formal Concept Analysis,ICSR,10.1007/978-3-642-38977-1_22,manual,,65,37,,merged,Ziadi2012_FeatureIdentification
+W1539495021,2013,Feature location in source code: a taxonomy and survey,J. Softw. Evol. Process.,10.1002/smr.567,automatic,,670,92,,merged,Kastner2014_VariabilityMining
+W1979100395,2013,Feature model extraction from large collections of informal product descriptions,ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE),10.1145/2491411.2491455,backward,A,157,110,IC2+IC4,included,Davril2013_InformalDescriptions
+W2495617574,2013,Feature-Oriented Software Product Lines - Concepts and Implementation,Springer eBooks,10.1007/978-3-642-37521-7,automatic,B,1021,611,IC2+IC5,included,Apel2013_FOSPLBook
+W2170276374,2013,Feature-interaction detection based on feature-based specifications,Computer Networks,10.1016/j.comnet.2013.02.025,backward,,92,46,,merged,Kastner2009_OptionalFeature
+W2041381656,2013,Feature-to-code traceability in a collection of software variants: Combining formal concept analysis and information retrieval,IEEE International Conference on Information Reuse and Integration (IRI),10.1109/iri.2013.6642474,backward,B,53,30,,merged,Ziadi2012_FeatureIdentification
+W2110025251,2013,Featured Transition Systems: Foundations for Verifying Variability-Intensive Systems and Their Application to LTL Model Checking,IEEE Trans. Software Eng.,10.1109/tse.2012.86,automatic,B,324,178,IC2,included,Classen2013_FTS
+W1991935996,2013,From comparison matrix to Variability Model: The Wikipedia case study,ASE,10.1109/ase.2013.6693116,automatic,A,37,31,IC4,merged,Acher2012_ProductDescriptions
+W1967492606,2013,From extended feature models to constraint logic programming,Sci. Comput. Program.,10.1016/j.scico.2012.06.004,automatic,A,49,40,,merged,Karatas2010_ExtendedFMs
+W2147745783,2013,Managing cloned variants: a framework and experience,SPLC,10.1145/2491627.2491644,manual,B,157,103,IC2,merged,Dubinsky2013_Cloning
+W2023501626,2013,Multi-objective test generation for software product lines,SPLC,10.1145/2491627.2491635,manual,A,134,97,IC2,merged,Henard2014_Similarity
+W167774923,2013,On Extracting Feature Models from Sets of Valid Feature Combinations,FASE,10.1007/978-3-642-37057-1_5,automatic,A,58,55,IC4,merged,LopezHerrejon2015_SearchBasedRE
+W4255176593,2013,On the value of user preferences in search-based software engineering: a case study in software product lines,ICSE,10.1109/icse.2013.6606595,automatic,B,212,98,IC3,included,Sayyad2013_MultiObjective
+W1504271833,2013,Quality of Merge-Refactorings for Product Lines,FASE,10.1007/978-3-642-37057-1_7,automatic,B,34,21,,merged,Conradi1998_VersionModels
+W2070238527,2013,Recovering traceability between features and code in product variants,SPLC,10.1145/2491627.2491630,manual,B,75,53,IC5,merged,Anquetil2010_Traceability
+W2069283169,2013,SPLLIFT: statically analyzing software product lines in minutes instead of years,PLDI,10.1145/2491956.2491976,automatic,B,116,77,IC3,included,Bodden2013_SPLLIFT
+W2009288394,2013,Scalable analysis of variable software,ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE),10.1145/2491411.2491437,backward,B,189,139,IC2,merged,Thum2014_AnalysisStrategies
+W2017630445,2013,Scalable prediction of non-functional properties in software product lines: Footprint and memory consumption,Inf. Softw. Technol.,10.1016/j.infsof.2012.07.020,automatic,B,113,77,,merged,Siegmund2012_SPLConqueror
+W1988748355,2013,Scalable product line configuration: A straw to break the camel's back,ASE,10.1109/ase.2013.6693104,automatic,A,170,86,,merged,Sayyad2013_MultiObjective
+W4252984174,2013,Strategies for product-line verification: case studies and experiments,ICSE,10.1109/icse.2013.6606594,automatic,B,143,82,,merged,Thum2014_AnalysisStrategies
+W2138643187,2013,"Systems and Software Variability Management - Concepts, Tools and Experiences",Systems and Software Variability Management,10.1007/978-3-642-36583-6,automatic,B,191,105,IC2,merged,Pohl2005_SPLEngineering
+W2042154985,2013,Variability-aware performance prediction: A statistical learning approach,ASE,10.1109/ase.2013.6693089,automatic,B,272,121,IC2,included,Guo2013_PerformancePrediction
+W2018475799,2013,Visualization and exploration of optimal variants in product line engineering,SPLC,10.1145/2491627.2491647,manual,B,77,52,IC5,merged,Botterweck2008_Visualization
+W2151725765,2014,42 variability bugs in the linux kernel: a qualitative analysis,ASE,10.1145/2642937.2642990,automatic,B,192,104,IC2,included,Abal2014_VariabilityBugs
+W2048064553,2014,A Classification and Survey of Analysis Strategies for Software Product Lines,ACM Comput. Surv.,10.1145/2580950,automatic,B,610,422,IC2+IC5,included,Thum2014_AnalysisStrategies
+W2005195948,2014,A Comparison of Test Case Prioritization Criteria for Software Product Lines,ICST,10.1109/icst.2014.15,automatic,A,99,63,IC2,merged,Henard2014_Similarity
+W2045558114,2014,A Scalable Approach to Exact Model and Commonality Counting for Extended Feature Models,IEEE Trans. Software Eng.,10.1109/tse.2014.2331073,automatic,A,37,30,,merged,Kubler2010_ModelCounting
+W2147431819,2014,An overview of Dynamic Software Product Line architectures and techniques: Observations from research and industry,J. Syst. Softw.,10.1016/j.jss.2013.12.038,automatic,B,200,89,,merged,Hallsteinsen2008_DSPL
+W2046832215,2014,Automating variability model inference for component-based language implementations,SPLC,10.1145/2648511.2648529,manual,A,33,22,IC4,merged,She2011_ReverseEngineering
+W2126210726,2014,Bypassing the Combinatorial Explosion: Using Similarity to Generate and Prioritize T-Wise Test Configurations for Software Product Lines,IEEE Trans. Software Eng.,10.1109/tse.2014.2327020,automatic,B,278,163,IC2,included,Henard2014_Similarity
+W2005549394,2014,Capturing variability in space and time with hyper feature models,VaMoS,10.1145/2556624.2556625,manual,A,60,49,IC3,included,Seidl2014_HyperFMs
+W2025562789,2014,Efficient synthesis of feature models,Inf. Softw. Technol.,10.1016/j.infsof.2014.01.012,automatic,A,73,64,IC2,merged,She2011_ReverseEngineering
+W2031425482,2014,Enhancing Clone-and-Own with Systematic Reuse for Developing Software Variants,IEEE International Conference on Software Maintenance (ICSM),10.1109/icsme.2014.61,backward,B,206,137,IC2+IC5,included,Fischer2014_ECCO
+W2059424378,2014,Evolving feature model configurations in software product lines,J. Syst. Softw.,10.1016/j.jss.2013.10.010,automatic,A,77,53,IC2,merged,White2008_ConfigurationDiagnosis
+W1999296854,2014,Exploring variability-aware execution for testing plugin-based web applications,ICSE,10.1145/2568225.2568300,automatic,B,156,81,IC3,included,Nguyen2014_VariabilityAwareExecution
+W176908942,2014,Feature Model Synthesis with Genetic Programming,SSBSE,10.1007/978-3-319-09940-8_11,automatic,A,37,33,,merged,LopezHerrejon2015_SearchBasedRE
+W2058217837,2014,Feature Relations Graphs: A Visualisation Paradigm for Feature Constraints in Software Product Lines,VISSOFT,10.1109/vissoft.2014.18,automatic,A,53,44,,merged,Botterweck2008_Visualization
+W2087216513,2014,Feature location for software product line migration: a mapping study,SPLC Workshops,10.1145/2647908.2655967,manual,B,53,44,,merged,Kastner2014_VariabilityMining
+W2144179818,2014,FeatureIDE: An extensible framework for feature-oriented software development,Sci. Comput. Program.,10.1016/j.scico.2012.06.002,automatic,B,593,401,IC2+IC5,included,Thum2014_FeatureIDE
+W2092052791,2014,Flexible product line engineering with a virtual platform,ICSE Companion,10.1145/2591062.2591126,automatic,B,116,68,,merged,Fischer2014_ECCO
+W2070009218,2014,Integrated management of variability in space and time in software families,SPLC,10.1145/2648511.2648514,manual,A,54,43,,merged,Seidl2014_HyperFMs
+W2003775793,2014,Mining configuration constraints: static analyses and empirical results,ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion),10.1145/2568225.2568283,backward,A,163,96,IC2,merged,Nadi2015_ConfigurationConstraints
+W2065587836,2014,On strategies for testing software product lines: A systematic literature review,Inf. Softw. Technol.,10.1016/j.infsof.2014.04.002,automatic,B,183,129,IC2+IC5,included,CarmoMachado2014_SPLTestingSLR
+W2002073464,2014,Quality attribute modeling and quality aware product configuration in software product lines,Softw. Qual. J.,10.1007/s11219-013-9197-z,automatic,B,57,35,,merged,Soltani2012_NonFunctionalConfiguration
+W2049637488,2014,Similarity-based prioritization in software product-line testing,SPLC,10.1145/2648511.2648532,manual,B,109,77,,merged,Henard2014_Similarity
+W2052296870,2014,Software product line engineering and variability management: achievements and challenges,FOSE,10.1145/2593882.2593888,automatic,B,233,119,IC2+IC5,merged,Pohl2005_SPLEngineering
+W2171511087,2014,Three Cases of Feature-Based Variability Modeling in Industry,MoDELS,10.1007/978-3-319-11653-2_19,automatic,A,82,60,IC2,merged,Berger2013_IndustrialSurvey
+W2005261664,2014,Towards system analysis with variability model metrics,VaMoS,10.1145/2556624.2556641,manual,A,39,27,,merged,Bagheri2011_StructuralMetrics
+W1984769393,2014,Variability Mining: Consistent Semi-automatic Detection of Product-Line Features,IEEE Trans. Software Eng.,10.1109/tse.2013.45,automatic,B,113,74,IC3,included,Kastner2014_VariabilityMining
+W2139380319,2014,Variability in Software Systems - A Systematic Literature Review,IEEE Trans. Software Eng.,10.1109/tse.2013.56,automatic,B,326,134,IC2+IC5,merged,Chen2009_VMSLR
+W1979990727,2014,WebFML: synthesizing feature models everywhere,SPLC Workshops,10.1145/2647908.2655974,manual,A,21,14,IC4,merged,Acher2013_FAMILIAR
+W2128208466,2014,Which configuration option should I change?,ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion),10.1145/2568225.2568251,backward,B,104,26,,merged,Xu2015_TooManyKnobs
+W2143853791,2015,A Survey on Modeling Techniques for Formal Behavioral Verification of Software Product Lines,VaMoS,10.1145/2701319.2701332,manual,B,31,21,,merged,Beek2016_ModalTransitionSystems
+W149184453,2015,A Systematic Literature Review of Software Product Line Management Tools,ICSR,10.1007/978-3-319-14130-5_6,manual,B,75,58,IC5,excluded,"EC3: tool survey, no new concept"
+W1517156259,2015,A first systematic mapping study on combinatorial interaction testing for software product lines,ICST Workshops,10.1109/icstw.2015.7107435,automatic,B,100,71,IC5,merged,Varshosaz2018_SamplingClassification
+W2016004512,2015,A systematic mapping study of search-based software engineering for software product lines,Inf. Softw. Technol.,10.1016/j.infsof.2015.01.008,automatic,B,113,61,IC5,merged,Sayyad2013_MultiObjective
+W2122968043,2015,An assessment of search-based techniques for reverse engineering feature models,J. Syst. Softw.,10.1016/j.jss.2014.10.037,automatic,A,87,59,IC2,included,LopezHerrejon2015_SearchBasedRE
+W2086812744,2015,Bottom-up adoption of software product lines: a generic and extensible approach,SPLC,10.1145/2791060.2791086,manual,B,138,91,IC3,included,Martinez2015_BottomUpAdoption
+W4230126391,2015,Combining Multi-Objective Search and Constraint Solving for Configuring Large Software Product Lines,ICSE (1),10.1109/icse.2015.69,automatic,B,246,128,IC2,included,Henard2015_SATIBEA
+W1970017388,2015,"Hey, you have given me too many knobs!: understanding and dealing with over-designed configuration in system software",ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE),10.1145/2786805.2786852,backward,B,243,52,IC3,included,Xu2015_TooManyKnobs
+W2053016913,2015,How automotive engineering is taking product line engineering to the extreme,SPLC,10.1145/2791060.2791071,manual,B,67,36,,merged,Flores2012_GeneralMotors
+W2105950237,2015,Maintaining feature traceability with embedded annotations,SPLC,10.1145/2791060.2791107,manual,B,82,39,,merged,Anquetil2010_Traceability
+W2036057195,2015,Mapping the design-space of textual variability modeling languages: a refined analysis,Int. J. Softw. Tools Technol. Transf.,10.1007/s10009-014-0362-x,automatic,A,42,39,,merged,Eichelberger2013_TextualAnalysis
+W2072617662,2015,Performance-influence models for highly configurable systems,ESEC/SIGSOFT FSE,10.1145/2786805.2786845,automatic,B,347,131,IC2,included,Siegmund2015_PerformanceInfluence
+W2040767332,2015,SAT-based analysis of large real-world feature models is easy,SPLC,10.1145/2791060.2791070,manual,A,98,74,IC2,included,Liang2015_LargeRealWorldFMs
+W2105357325,2015,Supporting distributed product configuration by integrating heterogeneous variability modeling approaches,Inf. Softw. Technol.,10.1016/j.infsof.2015.02.002,automatic,A,56,44,IC2,merged,Holl2012_MultiProductLines
+W1984677657,2015,Synthesis of attributed feature models from product descriptions,SPLC,10.1145/2791060.2791068,manual,A,46,41,IC2,merged,Acher2012_ProductDescriptions
+W4249516334,2015,The ECCO Tool: Extraction and Composition for Clone-and-Own,ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion),10.1109/icse.2015.218,backward,B,80,53,,merged,Fischer2014_ECCO
+W1692229780,2015,The Love/Hate Relationship with the C Preprocessor: An Interview Study,DROPS (Schloss Dagstuhl – Leibniz Center for Informatics),10.1184/r1/6626141,automatic,B,76,43,,merged,Feigenspan2013_BackgroundColors
+W2058154764,2015,What is a feature?: a qualitative study of features in industrial software product lines,SPLC,10.1145/2791060.2791108,manual,B,194,105,IC2,included,Berger2015_WhatIsAFeature
+W2048848542,2015,Where Do Configuration Constraints Stem From? An Extraction Approach and an Empirical Study,IEEE Transactions on Software Engineering,10.1109/tse.2015.2415793,backward,A,119,85,IC2,included,Nadi2015_ConfigurationConstraints
+W2181778884,2016,A bibliometric analysis of 20 years of research on software product lines,Inf. Softw. Technol.,10.1016/j.infsof.2015.11.004,automatic,B,121,38,IC5,excluded,"EC3: bibliometric study, no new concept (related work of the article)"
+W2294668324,2016,A comparison of 10 sampling algorithms for configurable systems,ICSE,10.1145/2884781.2884793,automatic,B,246,144,IC2,included,Medeiros2016_SamplingComparison
+W2532748438,2016,A feature-based personalized recommender system for product-line configuration,GPCE,10.1145/2993236.2993249,manual,A,49,31,IC3,included,Pereira2016_Recommender
+W2408684612,2016,A variability aware configuration management and revision control platform,ICSE (Companion Volume),10.1145/2889160.2889262,automatic,B,30,27,,merged,Linsbauer2017_VariationControl
+W2041313536,2016,Breathing ontological knowledge into feature model synthesis: an empirical study,Empir. Softw. Eng.,10.1007/s10664-014-9357-1,automatic,A,56,44,IC4,merged,She2011_ReverseEngineering
+W1986958631,2016,Clafer: unifying class and feature modeling,Softw. Syst. Model.,10.1007/s10270-014-0441-1,automatic,A,129,64,IC2,included,Bak2016_Clafer
+W1260237309,2016,Coevolution of variability models and related software artifacts - A fresh look at evolution patterns in the Linux kernel,Empir. Softw. Eng.,10.1007/s10664-015-9364-x,automatic,A,74,59,IC2,included,Passos2016_Coevolution
+W2527243989,2016,Comparing algorithms for efficient feature-model slicing,SPLC,10.1145/2934466.2934477,manual,A,33,29,,merged,Acher2011_Slicing
+W2515214571,2016,"Concepts, Operations, and Feasibility of a Projection-Based Variation Control System",IEEE International Conference on Software Maintenance (ICSM),10.1109/icsme.2016.88,backward,B,57,37,,merged,Linsbauer2017_VariationControl
+W2536424305,2016,Explaining anomalies in feature models,GPCE,10.1145/2993236.2993248,manual,A,65,47,IC3,included,Kowal2016_ExplainingAnomalies
+W2526677161,2016,Exploiting the enumeration of all feature model configurations: a new perspective with distributed computing,SPLC,10.1145/2934466.2934478,manual,A,32,24,IC4,merged,Kubler2010_ModelCounting
+W2364847970,2016,Feature-model interfaces: the highway to compositional analyses of highly-configurable systems,ICSE,10.1145/2884781.2884823,automatic,A,90,74,IC2,included,Schroter2016_FMInterfaces
+W2537192304,2016,IncLing: efficient product-line testing using incremental pairwise sampling,GPCE,10.1145/2993236.2993253,manual,A,91,74,IC2,merged,Krieter2020_YASA
+W2219042429,2016,Modelling and analysing variability in product families: Model checking of modal transition systems with variability constraints,J. Log. Algebraic Methods Program.,10.1016/j.jlamp.2015.11.006,automatic,B,93,60,IC3,included,Beek2016_ModalTransitionSystems
+W2511206070,2016,On essential configuration complexity: measuring interactions in highly-configurable systems,ASE,10.1145/2970276.2970322,automatic,B,140,85,IC3,included,Meinicke2016_ConfigurationComplexity
+W2526795135,2016,Partially safe evolution of software product lines,SPLC,10.1145/2934466.2934482,manual,B,24,22,,merged,Borba2012_RefinementTheory
+W1962592449,2016,Reasoning about product-line evolution using complex feature model differences,Autom. Softw. Eng.,10.1007/s10515-015-0185-3,automatic,A,81,61,IC2,included,Burdek2016_FMDifferences
+W2511493116,2016,Requirements modeling languages for software product lines: A systematic literature review,Inf. Softw. Technol.,10.1016/j.infsof.2015.08.007,automatic,B,58,16,IC5,excluded,"EC3: secondary study, no new concept"
+W2286629231,2016,SIP: Optimal Product Selection from Feature Models Using Many-Objective Evolutionary Optimization,ACM Trans. Softw. Eng. Methodol.,10.1145/2897760,automatic,A,121,51,,merged,Sayyad2013_MultiObjective
+W2526174560,2016,Using machine learning to infer constraints for product lines,SPLC,10.1145/2934466.2934472,manual,B,79,55,IC1,included,Temple2016_MLConstraints
+W4240055412,2017,A classification of variation control systems,GPCE,10.1145/3136040.3136054,manual,B,50,40,IC3,included,Linsbauer2017_VariationControl
+W2753132080,2017,Beyond Software Product Lines: Variability Modeling in Cyber-Physical Systems,SPLC (A),10.1145/3106195.3106217,manual,A,52,38,IC2,included,Kruger2017_CPS
+W2620899870,2017,Bottom-up technologies for reuse: automated extractive adoption of software product lines,ICSE (Companion Volume),10.1109/icse-c.2017.15,automatic,B,65,51,,merged,Martinez2015_BottomUpAdoption
+W2595077599,2017,Business Process Variability Modeling: A Survey,ACM Comput. Surv.,10.1145/3041957,automatic,A,238,30,IC2,excluded,EC2: business process variability
+W2574525925,2017,DarwinSPL: an integrated tool suite for modeling evolving context-aware software product lines,VaMoS,10.1145/3023956.3023962,manual,A,47,35,IC2,merged,Seidl2014_HyperFMs
+W2751553114,2017,ESPLA: A Catalog of Extractive SPL Adoption Case Studies,SPLC (B),10.1145/3109729.3109748,manual,B,105,89,,merged,Martinez2015_BottomUpAdoption
+W2483629945,2017,Exploring quality measures for the evaluation of feature models: a case study,J. Syst. Softw.,10.1016/j.jss.2016.07.040,automatic,A,23,13,,merged,Bagheri2011_StructuralMetrics
+W2740402962,2017,Finding near-optimal configurations in product lines by random sampling,ESEC/SIGSOFT FSE,10.1145/3106237.3106273,automatic,B,189,101,IC2,included,Oh2017_RandomSampling
+W2741942913,2017,Is there a mismatch between real-world feature models and product-line research?,ESEC/SIGSOFT FSE,10.1145/3106237.3106252,automatic,A,127,105,IC2,included,Knuppel2017_Mismatch
+W2769612187,2017,Learning Contextual-Variability Models,IEEE Softw.,10.1109/ms.2017.4121211,automatic,A,42,28,,merged,Temple2016_MLConstraints
+W2756040459,2017,Mastering Software Variability with FeatureIDE,Springer eBooks,10.1007/978-3-319-61443-4,automatic,B,179,131,IC2,merged,Apel2013_FOSPLBook
+W2586191823,2017,Reengineering legacy applications into software product lines: a systematic mapping,Empir. Softw. Eng.,10.1007/s10664-017-9499-z,automatic,B,166,113,IC2,included,Assuncao2017_ReengineeringMapping
+W2564056972,2017,Software product lines traceability: A systematic mapping study,Inf. Softw. Technol.,10.1016/j.infsof.2016.12.004,automatic,B,56,21,,merged,Anquetil2010_Traceability
+W2753453462,2017,Systematic Studies in Software Product Lines: A Tertiary Study,SPLC (A),10.1145/3106195.3106212,manual,B,40,22,IC5,merged,Raatikainen2019_SPLVMTertiaryStudy
+W2604879234,2017,Transfer Learning for Improving Model Predictions in Highly Configurable Software,SEAMS@ICSE,10.1109/seams.2017.11,automatic,B,124,32,,merged,Jamshidi2017_TransferLearning
+W2752159327,2017,Transfer learning for performance modeling of configurable systems: an exploratory analysis,ASE,10.1109/ase.2017.8115661,automatic,B,172,51,IC3,included,Jamshidi2017_TransferLearning
+W2343873501,2017,Variability extraction and modeling for product variants,Softw. Syst. Model.,10.1007/s10270-015-0512-y,automatic,A,98,67,IC2,merged,Assuncao2017_ReengineeringMapping
+W2891514372,2018,A classification of product sampling for software product lines,SPLC,10.1145/3233027.3233035,manual,B,113,91,IC3,included,Varshosaz2018_SamplingClassification
+W2767219025,2018,A systematic mapping study of information visualization for software product line engineering,J. Softw. Evol. Process.,10.1002/smr.1912,automatic,B,50,29,,merged,Botterweck2008_Visualization
+W2898266404,2018,Anomaly analyses for feature-model evolution,GPCE,10.1145/3278122.3278123,manual,A,34,31,IC2,merged,Kowal2016_ExplainingAnomalies
+W2883491382,2018,"Clafer: Lightweight Modeling of Structure, Behaviour, and Variability","The Art, Science, and Engineering of Programming",10.22152/programming-journal.org/2019/3/2,backward,A,38,29,IC2,merged,Bak2016_Clafer
+W2789351846,2018,Configuring Software Product Lines by Combining Many-Objective Optimization and SAT Solvers,ACM Trans. Softw. Eng. Methodol.,10.1145/3176644,automatic,A,94,26,,merged,Henard2015_SATIBEA
+W2769879317,2018,Data-efficient performance learning for configurable systems,Empir. Softw. Eng.,10.1007/s10664-017-9573-6,automatic,B,175,63,,merged,Guo2013_PerformancePrediction
+W2766121611,2018,FEVER: An approach to analyze feature-oriented changes and artefact co-evolution in highly configurable systems,Empir. Softw. Eng.,10.1007/s10664-017-9557-6,automatic,A,46,32,IC2,merged,Passos2016_Coevolution
+W2789738773,2018,Feature interaction in software product line engineering: A systematic mapping study,Inf. Softw. Technol.,10.1016/j.infsof.2018.01.016,automatic,B,55,40,,merged,Kastner2009_OptionalFeature
+W2893113314,2018,Feature location benchmark with argoUML SPL,SPLC,10.1145/3233027.3236402,manual,B,55,33,,merged,Kastner2014_VariabilityMining
+W2898888361,2018,Learning to sample: exploiting similarities across environments to learn performance models for configurable systems,ESEC/SIGSOFT FSE,10.1145/3236024.3236074,automatic,B,103,38,,merged,Jamshidi2017_TransferLearning
+W2531333253,2018,"Multi-purpose, multi-level feature modeling of large-scale industrial software systems",Softw. Syst. Model.,10.1007/s10270-016-0564-7,automatic,A,51,35,IC2,merged,Hartmann2008_ContextVariability
+W2894621248,2018,On the expressiveness of modal transition systems with variability constraints,Science of Computer Programming,10.1016/j.scico.2018.09.006,forward,B,22,11,,merged,Beek2016_ModalTransitionSystems
+W2791672417,2018,Personalized recommender systems for product-line configuration processes,Comput. Lang. Syst. Struct.,10.1016/j.cl.2018.01.003,automatic,B,57,30,,merged,Pereira2016_Recommender
+W2794846473,2018,Propagating configuration decisions with modal implication graphs,ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion),10.1145/3180155.3180159,backward,B,81,48,IC3,included,Krieter2018_ModalImplicationGraphs
+W2888536196,2018,Tackling combinatorial explosion: a study of industrial needs and practices for analyzing highly configurable systems,ASE,10.1145/3238147.3238201,automatic,A,66,39,IC2,excluded,"EC3: practitioners needs study, no new concept"
+W2793051425,2018,"Test them all, is it worth it? Assessing configuration sampling on the JHipster Web development stack",Empirical Software Engineering,10.1007/s10664-018-9635-4,backward,B,154,78,IC3,included,Halin2018_JHipster
+W2783199130,2018,Variability Bugs in Highly Configurable Systems: A Qualitative Analysis,ACM Trans. Softw. Eng. Methodol.,10.1145/3149119,automatic,B,135,76,,merged,Abal2014_VariabilityBugs
+W2886368483,2019,Automated analysis of feature models: Quo vadis?,Computing,10.1007/s00607-018-0646-1,automatic,A,119,80,IC2+IC4,included,Galindo2019_QuoVadis
+W2968555843,2019,"Feature modeling vs. decision modeling: history, comparison and perspectives",SPLC (B),10.1145/3307630.3342399,manual,A,17,15,,merged,Czarnecki2012_CoolFeatures
+W2967140848,2019,First international workshop on languages for modelling variability (MODEVAR 2019),SPLC (A),10.1145/3336294.3342364,manual,A,24,20,IC3,included,Benavides2019_MODEVAR
+W2968353421,2019,On language levels for feature modeling notations,SPLC (B),10.1145/3307630.3342404,manual,A,17,16,IC4,included,Thum2019_LanguageLevels
+W2967363435,2019,Principles of feature modeling,ESEC/SIGSOFT FSE,10.1145/3338906.3338974,automatic,A,99,57,IC3,included,Nesic2019_FMPrinciples
+W2967034934,2019,Product sampling for product lines: the scalability challenge,SPLC (A),10.1145/3336294.3336322,manual,A,89,71,IC2,merged,Varshosaz2018_SamplingClassification
+W2736565934,2019,SMTIBEA: a hybrid multi-objective optimization algorithm for configuring large constrained software product lines,Softw. Syst. Model.,10.1007/s10270-017-0610-0,automatic,B,88,41,,merged,Henard2015_SATIBEA
+W2907083496,2019,Software product lines and variability modeling: A tertiary study,J. Syst. Softw.,10.1016/j.jss.2018.12.027,automatic,A,121,85,IC2+IC4+IC5,included,Raatikainen2019_SPLVMTertiaryStudy
+W2954326695,2019,Supporting the statistical analysis of variability models,ICSE,10.1109/icse.2019.00091,automatic,A,35,28,IC3,included,Heradio2019_StatisticalAnalysisVM
+W2969172434,2019,Textual variability modeling languages: an overview and considerations,SPLC (B),10.1145/3307630.3342398,manual,A,58,47,IC3,included,HterBeek2019_TextualLanguages
+W2968671894,2019,Towards a new repository for feature model exchange,SPLC (B),10.1145/3307630.3342405,manual,A,12,10,,merged,Benavides2019_MODEVAR
+W2941640074,2019,Uniform Sampling of SAT Solutions for Configurable Systems: Are We There Yet?,ICST,10.1109/icst.2019.00032,automatic,A,109,70,IC2,included,Plazar2019_UniformSampling
+W2968570979,2019,Uniform random sampling product configurations of feature models that have numerical features,SPLC (A),10.1145/3336294.3336297,manual,A,98,59,IC2,included,Munoz2019_NumericalFeatures
+W2968916549,2019,Usage scenarios for a common feature modeling language,SPLC (B),10.1145/3307630.3342403,manual,A,28,27,IC4,included,Berger2019_UsageScenarios
+W2980047488,2019,Variability Modelling and Analysis During 30 Years,"From Software Engineering to Formal Methods and Tools, and Back",10.1007/978-3-030-30985-5_21,automatic,A,16,13,,merged,Galindo2019_QuoVadis
+W2967185606,2019,t-wise coverage by uniform sampling,SPLC (A),10.1145/3336294.3342359,manual,A,79,54,,merged,Plazar2019_UniformSampling
+W3094509341,2020,A BDD for Linux?: the knowledge compilation challenge for variability,SPLC (A),10.1145/3382025.3414943,manual,B,41,32,IC3,included,Thum2020_BDDForLinux
+W3096190689,2020,A Python framework for the automated analysis of feature models: A first step to integrate community efforts,SPLC (B),10.1145/3382026.3425773,manual,A,34,27,IC2,merged,Galindo2023_FLAMA
+W3048926792,2020,A classification and systematic review of product line feature model defects,Softw. Qual. J.,10.1007/s11219-020-09522-1,automatic,A,26,10,,merged,Kowal2016_ExplainingAnomalies
+W2979591158,2020,Automatic extraction of product line architecture and feature models from UML class diagram variants,Inf. Softw. Technol.,10.1016/j.infsof.2019.106198,automatic,A,59,26,IC2,merged,Assuncao2017_ReengineeringMapping
+W3005452026,2020,Evaluating #SAT solvers on industrial feature models,VaMoS,10.1145/3377024.3377025,manual,A,56,38,IC2,merged,Sundermann2021_SharpSATApplications
+W3093669422,2020,Extensible and modular abstract syntax for feature modeling based on language constructs,SPLC (A),10.1145/3382025.3414959,manual,A,8,8,IC4,merged,Thum2019_LanguageLevels
+W3005469596,2020,SMT-based variability analyses in FeatureIDE,VaMoS,10.1145/3377024.3377036,manual,A,46,34,IC2,included,Sprey2020_SMT
+W3093541404,2020,The benefits of a feature model in banking,SPLC (A),10.1145/3382025.3414946,manual,A,24,20,IC2,excluded,EC3: application report
+W3014105160,2020,The state of adoption and the challenges of systematic variability management in industry,Empir. Softw. Eng.,10.1007/s10664-019-09787-6,automatic,B,119,70,IC3,included,Berger2020_StateOfAdoption
+W3096123595,2020,"Towards Transforming Variability Models: Usage Scenarios, Required Capabilities and Challenges",SPLC (B),10.1145/3382026.3425768,manual,A,19,14,IC4,merged,Feichtinger2021_TRAVART
+W3093733622,2020,Variability Model Transformations: Towards Unifying Variability Modeling,SEAA,10.1109/seaa51224.2020.00037,automatic,A,14,10,IC4,merged,Feichtinger2021_TRAVART
+W3095490829,2020,Variability Transformation from Industrial Engineering Artifacts: An Example in the Cyber-Physical Production Systems Domain,SPLC (B),10.1145/3382026.3425770,manual,A,19,15,IC4,merged,Feichtinger2021_TRAVART
+W3004925679,2020,YASA: yet another sampling algorithm,VaMoS,10.1145/3377024.3377042,manual,B,89,69,IC3,included,Krieter2020_YASA
+W3197691745,2021,A first prototype of a new repository for feature model exchange and knowledge sharing,SPLC (B),10.1145/3461002.3473949,manual,A,9,7,,merged,Romero2024_UVLHub
+W3198694179,2021,A reusable set of real-world product line case studies for comparing variability models in research and practice,SPLC (B),10.1145/3461002.3473946,manual,A,15,9,,merged,Sundermann2024_Dataset
+W3126452914,2021,An Overview of Recommender Systems and Machine Learning in Feature Modeling and Configuration,VaMoS,10.1145/3442391.3442408,manual,A,33,10,,merged,Pereira2016_Recommender
+W3107848502,2021,Analysis of variability models: a systematic literature review,Softw. Syst. Model.,10.1007/s10270-020-00839-w,automatic,A,20,9,,merged,Galindo2019_QuoVadis
+W3127010458,2021,Applications of #SAT Solvers on Feature Models,VaMoS,10.1145/3442391.3442404,manual,A,50,38,IC2,included,Sundermann2021_SharpSATApplications
+W3120787194,2021,Deep Software Variability: Towards Handling Cross-Layer Configuration,VaMoS,10.1145/3442391.3442402,manual,B,25,18,IC3,included,Lesoil2021_DeepVariability
+W3036479628,2021,Evolution in dynamic software product lines,J. Softw. Evol. Process.,10.1002/smr.2293,automatic,A,40,23,IC2,merged,Hallsteinsen2008_DSPL
+W3211503229,2021,Explanations for over-constrained problems using QuickXPlain with speculative executions,Journal of Intelligent Information Systems,10.1007/s10844-021-00675-4,forward,,14,7,,merged,Junker2004_QuickXplain
+W3198116749,2021,Incremental construction of modal implication graphs for evolving feature models,SPLC (A),10.1145/3461001.3471148,manual,A,12,11,,merged,Krieter2018_ModalImplicationGraphs
+W3197621005,2021,Integration of UVL in FeatureIDE,SPLC (B),10.1145/3461002.3473940,manual,A,24,20,IC4,merged,Sundermann2021_UVL
+W2948648113,2021,Learning software configuration spaces: A systematic literature review,J. Syst. Softw.,10.1016/j.jss.2021.111044,automatic,B,186,77,IC3,included,Pereira2021_LearningConfigurationSpaces
+W3201701487,2021,Monte Carlo Simulations for Variability Analyses in Highly Configurable Systems,CEUR Workshop Proceedings,,forward,B,1,1,IC1,included,Horcas2021_Montecarlo
+W3198671970,2021,Monte Carlo tree search for feature model analyses: a general framework for decision-making,SPLC (A),10.1145/3461001.3471146,manual,A,16,10,IC1,included,Horcas2021_MCTS
+W3196342125,2021,On the scalability of building binary decision diagrams for current feature models,SPLC (A),10.1145/3461001.3474452,manual,A,35,25,IC2,merged,Thum2020_BDDForLinux
+W3162837131,2021,Seamless Variability Management With the Virtual Platform,ICSE,10.1109/icse43902.2021.00147,automatic,B,33,21,,merged,Fischer2014_ECCO
+W3128701017,2021,TRAVART: An Approach for Transforming Variability Models,VaMoS,10.1145/3442391.3442400,manual,A,63,51,IC2+IC4,included,Feichtinger2021_TRAVART
+W3197859799,2021,Yet another textual variability language?: a community effort towards a unified language,SPLC (A),10.1145/3461001.3471145,manual,A,92,74,IC2+IC4,included,Sundermann2021_UVL
+W4281784572,2022,"A conceptual model for unifying variability in space and time: Rationale, validation, and illustrative applications",Empir. Softw. Eng.,10.1007/s10664-021-10097-z,automatic,B,32,17,IC3,included,Ananieva2022_SpaceAndTime
+W4293153848,2022,Bridging the gap between academia and industry: transforming the universal variability language to pure: : variants and back,SPLC (B),10.1145/3503229.3547056,manual,A,18,16,IC2+IC4,merged,Feichtinger2021_TRAVART
+W4293153810,2022,FM fact label: a configurable and interactive visualization of feature model characterizations,SPLC (B),10.1145/3503229.3547025,manual,A,20,16,IC2+IC4,merged,Horcas2024_FMFactLabel
+W4293280193,2022,It's your loss: classifying information loss during variability model roundtrip transformations,SPLC (A),10.1145/3546932.3546990,manual,A,23,16,IC4,merged,Feichtinger2021_TRAVART
+W4213189125,2022,Reproducible Science and Deep Software Variability,VaMoS,10.1145/3510466.3510481,manual,A,5,4,,merged,Lesoil2021_DeepVariability
+W4213331320,2022,Towards Multidisciplinary Delta-Oriented Variability Management in Cyber-Physical Production Systems,VaMoS,10.1145/3510466.3511273,manual,A,25,17,IC2,merged,Kruger2017_CPS
+W4313563518,2022,Tseitin or not Tseitin? The Impact of CNF Transformations on Feature-Model Analyses,ASE,10.1145/3551349.3556938,automatic,A,55,32,IC2,included,Kuiter2022_Tseitin
+W4213231589,2022,Unified Operations for Variability in Space and Time,VaMoS,10.1145/3510466.3510483,manual,B,17,11,,merged,Ananieva2022_SpaceAndTime
+W4207018882,2022,Uniform and scalable sampling of highly configurable systems,Empir. Softw. Eng.,10.1007/s10664-021-10102-5,automatic,B,111,59,IC3,included,Heradio2022_BDDSampler
+W4304688792,2022,Variability Management in Dynamic Software Product Lines for Self-Adaptive Systems—A Systematic Mapping,Applied Sciences,10.3390/app122010240,backward,A,28,19,IC2,merged,Hallsteinsen2008_DSPL
+W4308032008,2023,A Monte Carlo tree search conceptual framework for feature model analyses,J. Syst. Softw.,10.1016/j.jss.2022.111551,automatic,A,24,11,,merged,Horcas2021_MCTS
+W4281939004,2023,Empirical analysis of the tool support for software product lines,Softw. Syst. Model.,10.1007/s10270-022-01011-2,automatic,A,57,34,IC2,excluded,"EC3: tool survey, no new concept"
+W4315866202,2023,Evaluating state-of-the-art # SAT solvers on industrial configuration spaces,Empir. Softw. Eng.,10.1007/s10664-022-10265-9,automatic,A,56,38,IC2,merged,Sundermann2021_SharpSATApplications
+W4360833249,2023,Exploiting d-DNNFs for Repetitive Counting Queries on Feature Models,arXiv,10.48550/arxiv.2303.12383,forward,A,4,2,,merged,Sundermann2024_dDNNF
+W4386156382,2023,FLAMA: A collaborative effort to build a new framework for the automated analysis of feature models,SPLC (B),10.1145/3579028.3609008,manual,A,60,53,IC2+IC4,included,Galindo2023_FLAMA
+W4385616879,2023,Finding Near-optimal Configurations in Colossal Spaces with Statistical Guarantees,ACM Transactions on Software Engineering and Methodology,10.1145/3611663,backward,B,49,19,,merged,Oh2017_RandomSampling
+W4386175534,2023,Generative AI for Reengineering Variants into Software Product Lines: An Experience Report,SPLC (B),10.1145/3579028.3609016,manual,B,40,21,,merged,Acher2023_LLMProgrammingVariability
+W4384270559,2023,Large Language Models to generate meaningful feature model instances,SPLC (A),10.1145/3579027.3608973,manual,A,47,24,IC2,included,Galindo2023_LLMFMs
+W4386175121,2023,On Programming Variability with Large Language Model-based Assistant,SPLC (A),10.1145/3579027.3608972,manual,B,41,20,IC3,included,Acher2023_LLMProgrammingVariability
+W4379115272,2023,Transforming Numerical Feature Models into Propositional Formulas and the Universal Variability Language,J. Syst. Softw.,10.1016/j.jss.2023.111770,automatic,A,43,13,,merged,Munoz2019_NumericalFeatures
+W4386156416,2023,UVLParser: Extending UVL with Language Levels and Conversion Strategies,SPLC (B),10.1145/3579028.3609013,manual,A,38,33,IC2+IC4,included,Sundermann2023_UVLParserExtensions
+W4401442125,2024,Collecting Feature Models from the Literature: A Comprehensive Dataset for Benchmarking,SPLC (A),10.1145/3646548.3672590,manual,A,36,29,IC2+IC4,included,Sundermann2024_Dataset
+W4401455385,2024,Configuring BDD Compilation Techniques for Feature Models,SPLC (A),10.1145/3646548.3676538,manual,A,17,11,,merged,Thum2020_BDDForLinux
+W4393237050,2024,Data visualization guidance using a software product line approach,J. Syst. Softw.,10.1016/j.jss.2024.112029,automatic,A,18,8,IC4,excluded,EC3: application report
+W4403537133,2024,Efficient Slicing of Feature Models via Projected d-DNNF Compilation,ASE,10.1145/3691620.3695594,automatic,A,7,7,,merged,Acher2011_Slicing
+W4398760834,2024,Embracing Deep Variability For Reproducibility and Replicability,ACM Conference on Reproducibility and Replicability (ACM REP),10.1145/3641525.3663621,forward,B,8,3,,merged,Lesoil2021_DeepVariability
+W4402898254,2024,FM fact label,Science of Computer Programming,10.1016/j.scico.2024.103214,forward,A,9,9,IC3,included,Horcas2024_FMFactLabel
+W4400157027,2024,"Feature Models - AI-Driven Design, Analysis and Applications",SpringerBriefs in Computer Science,10.1007/978-3-031-61874-1,automatic,A,68,29,IC2+IC4,included,Felfernig2024_AIDrivenFMs
+W4401518985,2024,Generating Feature Models with UVL's Full Expressiveness,SPLC (B),10.1145/3646548.3676602,manual,A,10,9,IC4,merged,Sundermann2023_UVLParserExtensions
+W4391155208,2024,Generative AI And Software Variability - A Research Vision,VaMoS,10.1145/3634713.3634722,manual,B,21,12,,merged,Acher2023_LLMProgrammingVariability
+W4391155186,2024,How Easy is SAT-Based Analysis of a Feature Model?,VaMoS,10.1145/3634713.3634733,manual,A,14,13,,merged,Liang2015_LargeRealWorldFMs
+W4388412287,2024,On the benefits of knowledge compilation for feature-model analyses,Ann. Math. Artif. Intell.,10.1007/s10472-023-09906-6,automatic,A,24,19,IC2,merged,Sundermann2024_dDNNF
+W4401118021,2024,Reusing d-DNNFs for Efficient Feature-Model Counting,ACM Trans. Softw. Eng. Methodol.,10.1145/3680465,automatic,A,28,17,IC2,included,Sundermann2024_dDNNF
+W4402146579,2024,Software product line testing: a systematic literature review,Empir. Softw. Eng.,10.1007/s10664-024-10516-x,automatic,B,26,6,,merged,CarmoMachado2014_SPLTestingSLR
+W4401455061,2024,Towards Deterministic Compilation of Binary Decision Diagrams From Feature Models,SPLC (A),10.1145/3646548.3672598,manual,A,12,10,,merged,Thum2020_BDDForLinux
+W4400190425,2024,UVLHub: A feature model data repository using UVL and open science principles,J. Syst. Softw.,10.1016/j.jss.2024.112150,automatic,A,38,33,IC2+IC4,included,Romero2024_UVLHub
+W4391155072,2024,UnWise: High T-Wise Coverage from Uniform Sampling,VaMoS,10.1145/3634713.3634716,manual,A,16,14,,merged,Krieter2020_YASA
+W4391901127,2024,"Variability modeling of products, processes, and resources in cyber-physical production systems engineering",J. Syst. Softw.,10.1016/j.jss.2024.112007,automatic,A,32,11,,merged,Kruger2017_CPS
+W4405747529,2025,Analysing Self-Adaptive Systems as Software Product Lines,J. Syst. Softw.,10.1016/j.jss.2024.112324,automatic,A,12,4,IC2,merged,Hallsteinsen2008_DSPL
+W4413860062,2025,Exploring Variability Modeling Challenges in UVL with a Dataset from the Restaurant Industry,SPLC (A),10.1145/3744915.3748468,manual,A,4,3,IC4,excluded,"EC4: 2025 or later, impact cannot be assessed yet (watch list)"
+W4405180706,2025,FM-PRO: A Feature Modeling Process,IEEE Trans. Software Eng.,10.1109/tse.2024.3513635,automatic,A,4,2,,merged,Nesic2019_FMPrinciples
+W4411173337,2025,Large Language Model assisted Transformation of Software Variants into a Software Product Line,ICSR,10.1109/icsr66718.2025.00008,manual,B,18,12,,merged,Acher2023_LLMProgrammingVariability
+W4410811220,2025,The Kubernetes variability model: Synthesizing variability from the K8s API Documentation: A case study,VaMoS,10.1145/3715340.3715440,manual,A,11,8,IC2,excluded,"EC4: 2025 or later, impact cannot be assessed yet (watch list)"
+W4410811775,2025,UVL web-based editing and analysis with flamapy.ide,VaMoS,10.1145/3715340.3715436,manual,A,15,10,IC2+IC4,merged,Galindo2023_FLAMA
+W4410812102,2025,UVL.js: Experiences on using UVL in the JavaScript Ecosystem,VaMoS,10.1145/3715340.3715437,manual,A,7,5,IC2,merged,Sundermann2023_UVLParserExtensions
+W4407025348,2025,UVL: Feature modelling with the Universal Variability Language,J. Syst. Softw.,10.1016/j.jss.2024.112326,automatic,A,128,90,IC2+IC4,included,Benavides2025_UVL
+W7124165321,2026,Can SAT Solvers Keep Up With the Linux Kernel's Feature Model?,ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion),10.1145/3744916.3787823,forward,A,1,1,,merged,Kuiter2026_LinuxHistory
+W7222702175,2026,Do LLMs Know UVL? Quantifying Factual Knowledge and Generative Capabilities in Variability Engineering,VARIABILITY,10.1007/978-3-032-40763-4_6,manual,A,0,0,,excluded,"EC4: 2025 or later, impact cannot be assessed yet (watch list)"
+W7164011039,2026,Early-Stage Product Line Validation Using LLMs: A Study on Semi-Formal Blueprint Analysis,SAC,10.1145/3748522.3779903,automatic,A,4,3,IC2,excluded,"EC4: 2025 or later, impact cannot be assessed yet (watch list)"
+W4409475865,2026,How Configurable Is the Linux Kernel? Analyzing Two Decades of Feature-Model History,ACM Trans. Softw. Eng. Methodol.,10.1145/3729423,automatic,A,27,17,IC2,included,Kuiter2026_LinuxHistory
+W7162123851,2026,Tackling Expressive Feature-Modeling Constructs With Pseudo-Boolean d-DNNF Compilation,IEEE Trans. Software Eng.,10.1109/tse.2026.3696093,automatic,A,2,1,,merged,Sundermann2024_dDNNF
+W7128822507,2026,"Testing Uniform Random Samplers: Methods, Datasets, and Protocols",ACM Transactions on Software Engineering and Methodology,10.1145/3797477,forward,B,3,2,,merged,Heradio2022_BDDSampler
+W7169748128,2026,mech-uvl: A Mechanized Semantic Toolkit for the Universal Variability Language,VARIABILITY (Satellite Events),10.1007/978-3-032-40421-3_7,manual,A,0,0,IC4,excluded,"EC4: 2025 or later, impact cannot be assessed yet (watch list)"
+W7115688203,2026,torte: Reproducible Feature-Model Experiments à la Carte,ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion),10.1145/3774748.3787618,forward,A,2,2,,merged,Kuiter2026_LinuxHistory

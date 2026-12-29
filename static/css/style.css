@@ -90,3 +90,36 @@ h1 {
     border-top: 1px solid #eee; 
     padding-top: 5px;
 }
+
+/* Selector de historias: barra fija, visible al desplazar la página en ambos sentidos */
+body { padding-bottom: 110px; }
+
+#story-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 8px 20px;
+    background: rgba(255, 255, 255, 0.96);
+    border-top: 2px solid #3498db;
+    z-index: 900; /* Por debajo del modal y del tooltip */
+}
+
+#story-steps[hidden] { display: none !important; } /* .d-flex de Bootstrap anula hidden */
+
+#story-text { max-width: 110ch; }
+
+.story-line {
+    fill: none;
+    stroke: #2c3e50;
+    stroke-width: 2px;
+    stroke-opacity: 0.45;
+    pointer-events: none;
+}
+
+.story-focus {
+    fill: none;
+    stroke: #e74c3c;
+    stroke-width: 2.5px;
+    pointer-events: none;
+}

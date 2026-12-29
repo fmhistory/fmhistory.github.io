@@ -1,10 +1,18 @@
 ---
 id: "CarmoMachado2014_SPLTestingSLR"
 title: "SPL Testing SLR"
-longtitle: "Software Product Line Testing: A Systematic Literature Review"
-description: "This Systematic Literature Review is a foundational milestone in the quality assurance of SPLs. Its historical importance lies in being one of the first major reviews to specifically focus on testing strategies aimed at achieving economies of scope and scale in SPL testing. The review systematically identified and classified available research, providing a crucial synthesis for the community. It explicitly defined and contrasted key strategies such as selection-based testing (testing a subset of products, e.g., T-wise testing) and family-based testing (testing the product line assets directly), and assessed their potential for efficiency gains. This work formalized the landscape of SPL testing, setting the context for subsequent research on identifying and addressing persistent gaps."
-concepts: ["Testing Strategies Taxonomy", "Selection-Based Testing", "Family-Based Testing", "Economies of Scale and Scope"]
-hierarchy: ["Software Product Lines", "Testing"]
-parents: []
+longtitle: "Strategies for testing software product lines: a systematic literature review"
+description: "Reviews the studies on product line testing published between 1998 and 2013, and organises them around two problems: which products to select and how to test them. It gathers the strategies available for each one, a picture that a later review updated with 118 studies up to 2022."
+concepts: ["Selection of products to test", "Testing of products", "Testing strategy"]
+hierarchy: ["Testing and Sampling", "Testing"]
+parents: ["McGregor2001_SPLTesting"]
+openalex: "W2065587836"
+evidence: "summary"
+reviewed: false
 ---
-Contenido adicional... Aquí puedes escribir notas internas que no se verán en el JSON, o el cuerpo del post si decides ampliar la web en el futuro.
+
+### Related works merged into this milestone
+* A systematic mapping study of software product lines testing (2011). https://doi.org/10.1016/j.infsof.2010.12.003
+* Software product line testing - A systematic mapping study (2011). https://doi.org/10.1016/j.infsof.2010.05.011
+* A survey on software product line testing (2012). https://doi.org/10.1145/2362536.2362545
+* Software product line testing: a systematic literature review (2024). https://doi.org/10.1007/s10664-024-10516-x

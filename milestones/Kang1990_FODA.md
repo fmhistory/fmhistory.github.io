@@ -2,10 +2,13 @@
 id: "Kang1990_FODA"
 title: "FODA"
 longtitle: "Feature-Oriented Domain Analysis (FODA)"
-description: "Feature modeling was originally proposed as part of the Feature-Oriented Domain Analysis (FODA) method. Historically, FODA builds on, among others, Neighbors's work on Draco, and Batory's domain analysis of DBMS and the Genesis tool."
-concepts: ["Feature", "Feature model", "Feature diagram"]
+description: "Introduces feature models as a product of domain analysis, to discover and exploit what related systems have in common. A feature is a prominent or distinctive user-visible aspect of a system, and the diagram organises features into mandatory, optional and alternative ones, completed with composition rules. The notation outlived the method for which it was created and is the starting point of this history."
+concepts: ["Feature", "Feature model", "Feature diagram", "Composition rule", "Binding time"]
 hierarchy: ["Fundamentals", "Feature model's origins"]
-parents: [Neighbors1984_Draco, Batory1988_GENESIS, Moore1989_KAPTUR, Biggerstaff1989_ROSE]
+parents: ["Neighbors1984_Draco", "Batory1988_GENESIS", "Lubars1988_ROSE", "Moore1989_KAPTUR", "PrietoDiaz1990_DomainAnalysis"]
+openalex: "W2099213660"
+evidence: "abstract"
+reviewed: false
 ---
 
 # Feature
@@ -22,7 +25,7 @@ Composition rules define the semantics existing between features that are not ex
 
 Selection of optional or alternative features is not made arbitrarily. It is usually made based on a number of objectives or concerns that the end-user (and customer) has. 
 
-One of the fundamental trade-offs a system architect makes is deciding when to "biihd" or fix the value of a feature, as this will have an impact on the final architecture. For the purpose of generalization and parameterization of the software architecture, alternative and optional features are grouped into t"hree classes based on when the binding of those features (i.e., instantiation of software) is done:
+One of the fundamental trade-offs a system architect makes is deciding when to "bind" or fix the value of a feature, as this will have an impact on the final architecture. For the purpose of generalization and parameterization of the software architecture, alternative and optional features are grouped into three classes based on when the binding of those features (i.e., instantiation of software) is done:
 
 - Compile-time features: features that result in different packaging of the software and, therefore, should be processed at compile-time. Examples of this class of features are those that result in different applications (of the same family), or those that are not expected to change once decided. It is better to process this class of features at compile- time for efficiency reasons (time and space).
 - Load-time features: features that are selected or defined at the beginning of execution but remain stable during the execution. Examples of this class of features are the features related to the operating environment (e.g., terminal types), and mission parameters of weapon systems. Software is generalized (e.g., table-driven software) for these features, and instantiation is done by providing values at the start of each execution.

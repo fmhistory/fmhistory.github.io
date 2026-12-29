@@ -26,7 +26,6 @@ class Timeline {
 
         // Scale and Layout Properties
         this.xScale = null;
-        this.yScale = null;
         this.colorScale = null;
         this.categoryMap = new Map(); // To map categories to a vertical index
         this.nodesById = new Map(this.nodes.map(d => [d.id, d]));
@@ -40,11 +39,21 @@ class Timeline {
             MAX_NODE_RADIUS: 12, // Max radius for citation scale (Extracted)
 
             // Layout
-            JITTER_AMOUNT: 100, // Maximum vertical distance for dispersal
+            PIXELS_PER_YEAR: 72, // Horizontal space of a year
+            ROW_HEIGHT: 30, // Vertical distance between two rows of milestones
             BOX_PADDING: 15, // Padding around milestones when calculating the box
+            BOX_GAP: 24, // Vertical distance between boxes (leaves room for the box title)
+            LANE_PADDING: 26, // Space above and below the content of a category
+            LABEL_CHAR_WIDTH: 6.2, // Estimated width of a character of a node label (10px font)
+            BOX_TITLE_CHAR_WIDTH: 6.4, // Estimated width of a character of a box title (12px font)
             TEMP_PATH_DELIMITER: '|', // Delimiter for hierarchy
-            VERTICAL_SPACING_FACTOR: 2.5,  // Increases vertical space between categories (adjust this value if necessary)
             LINK_CURVATURE_STRENGTH: 1, // For link curvature strength (0 = straight, 1 = very curved)
+            MAX_CITATIONS: 5000, // Citations from which a milestone has the maximum radius (avoids outliers)
+
+            // Categories from top to bottom. Categories not listed here are added at the end.
+            CATEGORY_ORDER: ['Fundamentals', 'Software Product Lines', 'Variability Modeling', 'Automated Analysis',
+                'Configuration', 'Testing and Sampling', 'Reverse Engineering', 'Evolution', 'Dynamic Variability',
+                'Variability Implementation', 'Tools and Datasets', 'Artificial Intelligence'],
 
             // Labels
             LABEL_OFFSET: 10, // Horizontal distance of the label from the circle
@@ -87,7 +96,10 @@ class Timeline {
         if (this.nodes.length === 0) return;
 
         // 1. Find all primary categories (First element of 'hierarchy')
-        const categories = Array.from(new Set(this.nodes.map(d => d.hierarchy[0]))).sort();
+        const order = this.CONFIG.CATEGORY_ORDER;
+        const rank = c => order.includes(c) ? order.indexOf(c) : order.length;
+        const categories = Array.from(new Set(this.nodes.map(d => d.hierarchy[0])))
+            .sort((a, b) => d3.ascending(rank(a), rank(b)) || d3.ascending(a, b));
         
         // 2. Create a map of Category -> Index (y_pos)
         // The index is the position of the baseline on the Y-axis.
@@ -100,9 +112,6 @@ class Timeline {
         this.nodes.forEach(node => {
             // node.hierarchy[0] is the primary category
             node.y_pos_base = this.categoryMap.get(node.hierarchy[0]);
-            
-            // Initialize final y_pos. This will be adjusted by the stacking logic.
-            node.y_pos = node.y_pos_base; 
 
             // For bounding box calculation (full paths)
             node.full_path = node.hierarchy.join(this.CONFIG.TEMP_PATH_DELIMITER);
@@ -116,20 +125,14 @@ class Timeline {
      * Defines the D3 scales based on the data domain and output range.
      */
     _setupScales() {
-        // --- 1. DYNAMIC HEIGHT CALCULATION (Height) ---
+        // --- 1. The height depends on the content of each category: see _calculateNodeFinalPositions() ---
 
-        // Category height must be larger to accommodate jittering and bounding boxes
-        const categoryHeight = 50 * this.CONFIG.VERTICAL_SPACING_FACTOR; // Use the new factor
-        
-        // CORRECTION to give more space above (and padding already gives space below)
-        this.height = (this.yDomainSize * categoryHeight) + 100; // Base height
-        
         // --- 2. DYNAMIC WIDTH CALCULATION (Width) ---
         
         const yearExtent = d3.extent(this.nodes, d => d.year);
         
         // Option A: Width based on Year Range
-        const minPixelsPerYear = 50; // 30px per year is a good minimum.
+        const minPixelsPerYear = this.CONFIG.PIXELS_PER_YEAR;
         const startYear = yearExtent[0] || (new Date().getFullYear() - 10);
         const endYear = yearExtent[1] || (new Date().getFullYear());
         const totalYears = endYear - startYear + 1;
@@ -139,20 +142,9 @@ class Timeline {
         // Option B: Ensure a minimum absolute width if the year range is small
         this.width = Math.max(calculatedWidth, 900); // 900px as minimum absolute width.
 
-        // --- 3. CRITICAL SVG DIMENSION UPDATE ---
-        
-        const fullWidth = this.width + this.margin.left + this.margin.right;
-        const fullHeight = this.height + this.margin.top + this.margin.bottom;
-
-        // Update SVG dimensions created in _initializeSVG!
-        this.svg
-            .attr("width", fullWidth)
-            .attr("height", fullHeight)
-            .attr("viewBox", `0 0 ${fullWidth} ${fullHeight}`);
-
         // --- 4. SCALE DEFINITIONS ---
         // X Scale (Time) - Uses the new this.width
-        const yearPadding = (endYear - startYear) * 0.05;
+        const yearPadding = 1.5; // Years left free at both ends
         const paddedDomain = [
             startYear - yearPadding, 
             endYear + yearPadding
@@ -162,20 +154,13 @@ class Timeline {
             .domain(paddedDomain) 
             .range([0, this.width]); // Range uses the dynamic width
 
-        // Y Scale (Vertical Position) - Uses the new this.height
-        this.yScale = d3.scalePoint() 
-            .domain(d3.range(1, this.yDomainSize + 1)) // We extend the domain to add an empty "lane" at the beginning and end
-            //.domain(d3.range(0, this.yDomainSize + 2)) // We extend the domain to add an empty "lane" at the beginning and end
-            .range([this.height, 50])  // el 50 baja las categorías para dar espacio arriba
-            .padding(0.5); 
-            
         // Color Scale (remains the same)
         const categories = Array.from(this.categoryMap.keys());
-        this.colorScale = d3.scaleOrdinal(d3.schemeCategory10) 
+        this.colorScale = d3.scaleOrdinal([...d3.schemeCategory10, '#1b4f72', '#7d6608']) 
             .domain(categories);
 
         // 🛑 NEW: Scale for Node Radius (based on Citations)
-        const citationsExtent = d3.extent(this.nodes, d => d.citations || 0);
+        const citationsExtent = d3.extent(this.nodes, d => Math.min(d.citations || 0, this.CONFIG.MAX_CITATIONS));
 
         // Define a radius range: minimum 4px, maximum 12px (adjustable)
         const minRadius = this.CONFIG.MIN_NODE_RADIUS;
@@ -183,7 +168,8 @@ class Timeline {
 
         this.radiusScale = d3.scaleSqrt() // d3.scaleSqrt is better for areas/volumes (circle size)
             .domain(citationsExtent)
-            .range([minRadius, maxRadius]);
+            .range([minRadius, maxRadius])
+            .clamp(true);
 
         // Handle case where there are no citations (extent is [0, 0])
         if (citationsExtent[0] === citationsExtent[1]) {
@@ -192,66 +178,75 @@ class Timeline {
     }
     
     /**
-     * Implements Baricenter and Jittering for the final vertical position (d.y_pos).
-     * Based on calculateNodePositions from timeline_old.js.
+     * Places items in the first row where they do not overlap horizontally with the previous ones.
+     * @param {Array} items - Objects with x0 and x1, sorted by x0.
+     * @returns {Array} Rows of items.
+     */
+    _packInRows(items) {
+        const rows = [];
+        items.forEach(item => {
+            const row = rows.find(r => r[r.length - 1].x1 <= item.x0);
+            if (row) row.push(item); else rows.push([item]);
+        });
+        return rows;
+    }
+
+    /**
+     * Calculates the final position of every node. A category is a lane whose height depends on its content.
+     * Each subcategory is a box: its milestones are distributed in rows so that labels do not overlap,
+     * and the boxes of a lane share the same shelf when they do not overlap in time.
      */
     _calculateNodeFinalPositions() {
-        const { JITTER_AMOUNT } = this.CONFIG;
+        const { ROW_HEIGHT, BOX_PADDING, BOX_GAP, LANE_PADDING, LABEL_CHAR_WIDTH, BOX_TITLE_CHAR_WIDTH } = this.CONFIG;
+        const sortKey = d => d.x_coord;
 
-        // 1. Calculate initial coordinates (x_coord, y_coord)
         this.nodes.forEach(node => {
-            node.x_coord = this.xScale(node.year); 
-            node.y_coord = this.yScale(node.y_pos_base); // Center line position
+            node.x_coord = this.xScale(node.year);
+            node.label_end = node.x_coord + Math.max(14, (node.title || '').length * LABEL_CHAR_WIDTH);
         });
 
-        const nodesByYPos = d3.group(this.nodes, d => d.y_pos_base);
+        this.laneCenters = new Map();
+        this.laneTops = new Map();
+        let laneTop = 0;
+        this.categoryMap.forEach((_, category) => {
+            const laneNodes = this.nodes.filter(d => d.hierarchy[0] === category);
 
-        nodesByYPos.forEach(nodeGroup => {
-            const nodesByYear = d3.group(nodeGroup, d => d.year);
-            
-            nodesByYear.forEach(yearGroup => {
-                
-                // 2. Calculate Baricenter (only if there is temporal collision)
-                if (yearGroup.length > 1) {
-                    
-                    yearGroup.forEach(node => {
-                        let neighborYSum = 0;
-                        let neighborCount = 0;
-                        
-                        const connectedLinks = this.links.filter(link => link.source === node.id || link.target === node.id);
+            // 1. Distribute the milestones of each subcategory in rows (nested subcategories in consecutive rows)
+            const boxes = Array.from(d3.group(laneNodes, d => d.hierarchy[1] || ''), ([name, boxNodes]) => {
+                let rowCount = 0;
+                const nested = d3.groups(boxNodes, d => d.hierarchy.slice(2).join('|')).sort((a, b) => d3.ascending(a[0], b[0]));
+                nested.forEach(([subname, subNodes]) => {
+                    if (subname && rowCount > 0) rowCount += 1; // Room for the title of the nested box
+                    const items = subNodes.map(node => ({ node, x0: node.x_coord - 14, x1: node.label_end }))
+                        .sort((a, b) => d3.ascending(a.x0, b.x0));
+                    const rows = this._packInRows(items);
+                    rows.forEach((row, i) => row.forEach(item => { item.node.row = rowCount + i; }));
+                    rowCount += rows.length;
+                });
+                const x0 = d3.min(boxNodes, sortKey) - BOX_PADDING;
+                const x1 = Math.max(d3.max(boxNodes, d => d.label_end) + BOX_PADDING, x0 + name.length * BOX_TITLE_CHAR_WIDTH);
+                return { nodes: boxNodes, x0, x1: x1 + 10, height: (rowCount - 1) * ROW_HEIGHT + 2 * BOX_PADDING };
+            }).sort((a, b) => d3.ascending(a.x0, b.x0));
 
-                        connectedLinks.forEach(link => {
-                            const otherId = link.source === node.id ? link.target : link.source;
-                            const otherNode = this.nodesById.get(otherId);
-                            
-                            if (otherNode && otherNode.y_coord !== undefined) { 
-                                neighborYSum += otherNode.y_coord;
-                                neighborCount++;
-                            }
-                        });
-                        // Baricenter: averaged ideal Y position of neighbors.
-                        node.baricenter = neighborCount > 0 ? neighborYSum / neighborCount : node.y_coord;
-                    });
-                    
-                    // 3. Sorting and Jittering
-                    yearGroup.sort((a, b) => d3.ascending(a.baricenter, b.baricenter));
-                    
-                    const total = yearGroup.length;
-                    // Apply Jittering (vertical displacement from the center line)
-                    yearGroup.forEach((node, index) => {
-                        node.y_jitter = JITTER_AMOUNT * (index - (total - 1) / 2);
-                    });
-                } else {
-                    yearGroup[0].y_jitter = 0;
-                }
+            // 2. Distribute the boxes in shelves
+            let y = laneTop + LANE_PADDING;
+            this._packInRows(boxes).forEach(shelf => {
+                shelf.forEach(box => box.nodes.forEach(node => {
+                    node.y_pos = y + BOX_PADDING + node.row * ROW_HEIGHT;
+                }));
+                y += d3.max(shelf, box => box.height) + BOX_GAP;
             });
-
-            // 4. Calculate the Final Vertical Position and assign it to node.y_pos
-            nodeGroup.forEach(node => {
-                // Final position = Center position + Jitter (displacement)
-                node.y_pos = node.y_coord + node.y_jitter; 
-            });
+            const laneBottom = y - BOX_GAP + LANE_PADDING / 2;
+            this.laneTops.set(category, laneTop);
+            this.laneCenters.set(category, (laneTop + laneBottom) / 2);
+            laneTop = laneBottom;
         });
+
+        // 3. The dimensions of the SVG depend on the resulting layout
+        this.height = laneTop + 20;
+        const fullWidth = this.width + this.margin.left + this.margin.right;
+        const fullHeight = this.height + this.margin.top + this.margin.bottom;
+        this.svg.attr("width", fullWidth).attr("height", fullHeight).attr("viewBox", `0 0 ${fullWidth} ${fullHeight}`);
     }
 
     /**
@@ -276,7 +271,7 @@ class Timeline {
         allUniquePrefixes.forEach(fullPath => {
             const pathParts = fullPath.split(this.CONFIG.TEMP_PATH_DELIMITER);
             const primaryCat = pathParts[0];
-            const nodesInPrefix = this.nodes.filter(d => d.full_path.startsWith(fullPath));
+            const nodesInPrefix = this.nodes.filter(d => (d.full_path + '|').startsWith(fullPath + '|'));
 
             if (nodesInPrefix.length > 0) {
                 const x_values = nodesInPrefix.map(d => d.x_coord);
@@ -288,8 +283,8 @@ class Timeline {
                     category: primaryCat,
                     level: pathParts.length,
                     x_min: d3.min(x_values) - this.CONFIG.BOX_PADDING,
-                    x_max: d3.max(x_values) + this.CONFIG.BOX_PADDING,
-                    y_min: d3.min(y_values) - this.CONFIG.BOX_PADDING,
+                    x_max: Math.max(d3.max(nodesInPrefix, d => d.label_end), d3.max(x_values) + this.CONFIG.BOX_PADDING),
+                    y_min: d3.min(y_values) - this.CONFIG.BOX_PADDING - 5,
                     y_max: d3.max(y_values) + this.CONFIG.BOX_PADDING
                 };
                 box.width = box.x_max - box.x_min;
@@ -307,19 +302,21 @@ class Timeline {
     _drawBackgroundAndAxes() {
         const categories = Array.from(this.categoryMap.keys());
 
-        // 1. Y Axis (Category Labels)
-        const yAxis = d3.axisLeft(this.yScale)
-            .tickFormat(d => {
-                const category = Array.from(this.categoryMap.entries()).find(([key, value]) => value === d);
-                return category ? category[0] : '';
-            })
-            .tickSize(0) 
-            .tickPadding(10); 
-            
-        this.chartArea.append("g")
-            .attr("class", "y-axis")
-            .call(yAxis)
-            .select(".domain").remove();
+        // 1. Category labels: they stay visible when the page is scrolled horizontally
+        const labels = this.chartArea.append("g").attr("class", "y-axis");
+        categories.forEach(catName => {
+            const words = catName.split(' ');
+            const lines = words.length > 2 ? [words.slice(0, -1).join(' '), words[words.length - 1]] : words;
+            const text = labels.append("text")
+                .attr("text-anchor", "end").attr("y", this.laneCenters.get(catName) - (lines.length - 1) * 8)
+                .style("font-size", "13px").style("font-weight", "bold").style("fill", this.colorScale(catName))
+                .style("paint-order", "stroke").style("stroke", "#f9f9f9").style("stroke-width", "5px");
+            lines.forEach((line, i) => text.append("tspan").attr("x", -12).attr("dy", i ? 16 : 0).text(line));
+        });
+        window.addEventListener("scroll", () => {
+            labels.attr("transform", `translate(${Math.max(0, window.scrollX - 20)}, 0)`);
+        });
+        this.categoryLabels = labels;
 
         // 2. X Axis (Time: Top & Bottom)
         const xAxisBottom = d3.axisBottom(this.xScale)
@@ -340,7 +337,13 @@ class Timeline {
 
         // 3. Category Branches (Horizontal Lines)
         categories.forEach(catName => {
-            const y = this.yScale(this.categoryMap.get(catName)); // Center Y position
+            const y = this.laneCenters.get(catName); // Center Y position
+            if (this.laneTops.get(catName) > 0) { // Separator between categories
+                this.chartArea.append("line")
+                    .attr("x1", -this.margin.left).attr("x2", this.width)
+                    .attr("y1", this.laneTops.get(catName)).attr("y2", this.laneTops.get(catName))
+                    .attr("stroke", "#e5e8e8");
+            }
             this.chartArea.append("line")
                 .attr("x1", 0).attr("y1", y).attr("x2", this.width).attr("y2", y)
                 .attr("stroke", "#bdc3c7").attr("stroke-dasharray", "4,4");
@@ -356,7 +359,7 @@ class Timeline {
                 this.chartArea.append("rect")
                     .attr("x", box.x_min).attr("y", box.y_min)
                     .attr("width", box.width).attr("height", box.height)
-                    .attr("fill", "none").attr("stroke", this.colorScale(box.category))
+                    .attr("fill", "#f9f9f9").attr("fill-opacity", 0.6).attr("stroke", this.colorScale(box.category))
                     .attr("stroke-dasharray", "5,3")
                     .attr("stroke-width", 1)
                     .attr("class", `bbox bbox-level-${box.level}`); 
@@ -452,11 +455,11 @@ class Timeline {
             .style("cursor", "pointer");
 
         // Tooltip Events
-        nodeCircles.on("mouseover", (event, d) => this._showTooltip(event, d))
+        nodeCircles.on("mouseover", (event, d) => { this._showTooltip(event, d); this._highlightLinks(d); })
             .on("mousemove", (event) => d3.select("#custom-tooltip")
                                              .style("left", (event.pageX + 10) + "px")
                                              .style("top", (event.pageY - 20) + "px"))
-            .on("mouseout", () => this._hideTooltip())
+            .on("mouseout", () => { this._hideTooltip(); this._highlightLinks(null); })
 
         // 2. ADD INTERACTIVITY (Click)
         nodeCircles.on("click", (event, d) => { 
@@ -511,6 +514,56 @@ class Timeline {
     }
 
     /**
+     * Highlights the links of a milestone with its predecessors and successors.
+     * @param {Object|null} d - The node data, or null to restore the links.
+     */
+    _highlightLinks(d) {
+        const base = this.story ? 0.08 : null; // Links fade while a story is shown
+        this.chartArea.selectAll(".link")
+            .style("stroke", l => d && (l.source === d || l.target === d) ? this.colorScale(d.hierarchy[0]) : "#ccc")
+            .style("stroke-opacity", l => !d ? base : (l.source === d || l.target === d ? 1 : (base || 0.15)));
+    }
+
+    /**
+     * Shows a story: its key milestones, joined by a line, stand out over the supporting ones and the rest fades.
+     * @param {Object|null} story - Object with 'key' and 'supporting' lists of ids, or null to show everything.
+     */
+    showStory(story) {
+        this.story = story;
+        const key = new Set(story ? story.key : []), supporting = new Set(story ? story.supporting : []);
+        const opacity = d => !story || key.has(d.id) ? 1 : supporting.has(d.id) ? 0.55 : 0.1;
+        this.chartArea.selectAll(".node").style("opacity", opacity)
+            .attr("stroke", d => key.has(d.id) ? "#2c3e50" : null).attr("stroke-width", d => key.has(d.id) ? 2 : null);
+        this.chartArea.selectAll(".node-label").style("opacity", opacity)
+            .style("font-weight", d => key.has(d.id) ? "bold" : null);
+        this.chartArea.selectAll(".story-line").remove();
+        if (story) {
+            const nodes = story.key.map(id => this.nodesById.get(id)).filter(Boolean);
+            this.chartArea.insert("path", ".nodes").attr("class", "story-line")
+                .attr("d", d3.line().x(d => d.x_coord).y(d => d.y_pos).curve(d3.curveMonotoneX)(nodes));
+        }
+        this._highlightLinks(null);
+    }
+
+    /**
+     * Scrolls the page to center a milestone and marks it.
+     * @param {string|null} id - The id of the milestone, or null to remove the mark.
+     */
+    focusNode(id) {
+        this.chartArea.selectAll(".story-focus").remove();
+        const node = id && this.nodesById.get(id);
+        if (!node) return;
+        this.chartArea.append("circle").attr("class", "story-focus")
+            .attr("cx", node.x_coord).attr("cy", node.y_pos).attr("r", this.radiusScale(node.citations || 0) + 6);
+        const box = this.svg.node().getBoundingClientRect();
+        window.scrollTo({
+            left: box.left + window.scrollX + this.margin.left + node.x_coord - window.innerWidth / 2,
+            top: box.top + window.scrollY + this.margin.top + node.y_pos - window.innerHeight / 2,
+            behavior: "smooth"
+        });
+    }
+
+    /**
      * Hides the tooltip.
      */
     _hideTooltip() {
@@ -532,6 +585,7 @@ class Timeline {
         this._drawBackgroundAndAxes();
         this._drawLinks();
         this._drawNodes();
+        this.categoryLabels.raise();
 
         console.log("Timeline rendered successfully.");
     }

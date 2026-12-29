@@ -28,7 +28,7 @@ export function showNodeDetails(d) {
     const linkText = urlValue || '-';
     
     // Generar la cadena de Referencia completa (tal cual estaba en el código antiguo)
-    const textReference = `${d.authors}. ${d.title}.${d.journal || d.booktitle ? ` ${d.journal || d.booktitle},` : ''} ${d.year}. ${d.volume ? `${d.volume}:` : ''}${d.pages ? ` ${d.pages.replace(/--/g, '-')}.` : ''}${d.address ? ` ${d.address}.` : ''} ${d.doi ? `${d.doi}` : d.url ? `${d.url}` : ''}${d.awards && d.awards.length > 0 ? ` ${d.awards.map(i => ` «${i}»`).join(', ')}` : ''}`;
+    const textReference = `${d.authors}. ${d.pubtitle || d.title}.${d.journal || d.booktitle ? ` ${d.journal || d.booktitle},` : ''} ${d.year}. ${d.volume ? `${d.volume}:` : ''}${d.pages ? ` ${d.pages.replace(/--/g, '-')}.` : ''}${d.address ? ` ${d.address}.` : ''} ${d.doi ? `${d.doi}` : d.url ? `${d.url}` : ''}${d.awards && d.awards.length > 0 ? ` ${d.awards.map(i => ` «${i}»`).join(', ')}` : ''}`;
 
     // 3. Rellenar el contenido HTML
     modalBody.innerHTML = `
@@ -51,7 +51,7 @@ export function showNodeDetails(d) {
             ${d.year ? `<p><strong>Date:</strong> ${d.month ? d.month : ''} ${d.year}</p>` : ''}
             ${d.address ? `<p><strong>Address:</strong> ${d.address}</p>` : ''}
             ${d.publisher ? `<p><strong>Publisher:</strong> ${d.publisher}<p>` : ''}
-            ${d.citations ? `<p><strong>Citations (Semantic Scholar):</strong> ${d.citations}</p>` : ''}
+            ${d.citations ? `<p><strong>Citations (OpenAlex):</strong> ${d.citations}</p>` : ''}
             ${urlValue ? `<p><strong>DOI/Handle/URL:</strong> <a href="${urlValue}" target="_blank" rel="noopener noreferrer">${linkText}</a></p>` : ''}
             <hr style="border-top: 1px solid #ccc;">
             ${textReference ? `<p><strong>Reference:</strong> <span id="fullReferenceText">${textReference}</span></p>` : ''}

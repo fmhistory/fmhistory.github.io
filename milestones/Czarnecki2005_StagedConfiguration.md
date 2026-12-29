@@ -1,12 +1,12 @@
 ---
 id: "Czarnecki2005_StagedConfiguration"
-title: "Multi-level configuration"
-longtitle: "Multi-level Configuration of Feature Models"
-description: "This work extended the Staged Configuration concept with Multilevel Configuration, where separate feature models define the choices for each stage. This multilevel approach was specifically proposed as a solution to avoid \"analysis paralysis\" by separating configuration choices based on abstraction levels."
-concepts: ["Staged configuration", "Multi-level configuration", "Cardinality-based feature model"]
-hierarchy: ["Configuration"]
-parents: [Czarnecki2004_StagedConfiguration]
-awards: []
+title: "Multi-level Configuration"
+longtitle: "Staged configuration through specialization and multi-level configuration"
+description: "Adds a second way to configure in stages: multi-level configuration, in which the choices of each stage are defined by separate feature models. Separating levels of abstraction also avoids the \"analysis paralysis\" caused by mixing features of very different nature in one model."
+concepts: ["Multi-level configuration", "Staged configuration", "Analysis paralysis"]
+hierarchy: ["Configuration", "Staged Configuration"]
+parents: ["Czarnecki2004_StagedConfiguration"]
+openalex: "W1995689188"
+evidence: "abstract"
+reviewed: false
 ---
-
-### Internal Notes

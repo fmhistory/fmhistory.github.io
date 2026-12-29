@@ -1,11 +1,16 @@
 ---
 id: "Prehofer1997_FOP"
 title: "FOP"
-longtitle: "Feature-Oriented Programming (FOP)"
-description: "This milestone marks the introduction and formalization of Feature-Oriented Programming (FOP). This work first proposed the concept, defining features as fine-grained increments of functionality similar to (abstract) subclasses but focused on the core functionality, with feature interactions (method overwrites) being specified separately. The core idea was to enable an exponential number of product combinations from a base set of features and quadratic interaction resolutions, going beyond standard object-oriented composition mechanisms like inheritance."
-concepts: ["Feature-oriented programming (FOP)"]
+longtitle: "Feature-oriented programming (FOP)"
+description: "Proposes to compose objects from a set of features, similar to abstract subclasses, and to specify separately how a feature is adapted in the presence of another. With a quadratic number of interaction resolutions, an exponential number of combinations can be obtained, which generalises inheritance and aggregation. It gave a name to the paradigm that takes features to the code; the 2001 journal version develops the model."
+concepts: ["Feature-oriented programming (FOP)", "Feature interaction handler", "Object composition from features"]
 hierarchy: ["Variability Implementation", "Composition-based approaches", "Feature-oriented programming (FOP)"]
 parents: []
-awards: ["🏆Most Influential Paper Award at SPLC 2018"]
+awards: ["🏆SPLC Most Influential Paper Award 2018"]
+openalex: "W1591471358"
+evidence: "summary"
+reviewed: false
 ---
-Contenido adicional... Aquí puedes escribir notas internas que no se verán en el JSON, o el cuerpo del post si decides ampliar la web en el futuro.
+
+### Related works merged into this milestone
+* Feature-oriented programming: A new way of object composition (2001). https://doi.org/10.1002/cpe.583

@@ -1,11 +1,14 @@
 ---
 id: "Sundermann2021_UVL"
 title: "UVL Inception"
-longtitle: "Yet Another Textual Variability Language? A Community Effort Towards a Unified Language"
-description: "This paper introduces the Universal Variability Language (UVL), a community-driven initiative born from the MODEVAR workshop to address the fragmentation of textual feature modeling languages. It proposes UVL as a human-readable pivot format designed to facilitate model exchange between diverse researchers and practitioners. The work evaluates community preferences to ensure the language serves as a unifying standard rather than just another competing notation."
-concepts: ["Universal Variability Language (UVL)", "Pivot language", "Textual variability modeling", "MODEVAR initiative", "Human-readable exchange format"]
-hierarchy: ["Variability modeling", "Textual Variability Languages", "UVL"]
-parents: [HterBeek2019_TextualLanguages,Berger2019_UsageScenarios,Thum2019_LanguageLevels]
+longtitle: "A community effort towards a unified textual variability language"
+description: "Describes the cooperative development of a textual variability language within the MODEVAR initiative, to avoid the continuous translation of models between formats. The preferences of the community guided the initial design and its acceptance was then evaluated, with promising results. It is the origin of UVL."
+concepts: ["Universal Variability Language (UVL)", "Community-driven design", "Model exchange"]
+hierarchy: ["Variability Modeling", "Textual Variability Languages", "UVL"]
+parents: ["HterBeek2019_TextualLanguages", "Berger2019_UsageScenarios", "Thum2019_LanguageLevels"]
+openalex: "W3197859799"
+evidence: "abstract"
+reviewed: false
 ---
 
 ### Historical Significance
@@ -14,4 +17,6 @@ Before UVL, the lack of a standardized textual language forced researchers to co
 ### Key Contributions
 * **Community-Driven Design**: Developed through the MODEVAR initiative involving dozens of researchers to ensure broad acceptance.
 * **Pivot Format**: Established UVL's primary role as a language for exchanging models between different analysis tools.
-* **Initial Tooling**: Introduced a parser library and integrated UVL into established tools like FeatureIDE and TRAVART.
+
+### Related works merged into this milestone
+* Integration of UVL in FeatureIDE (2021). https://doi.org/10.1145/3461002.3473940

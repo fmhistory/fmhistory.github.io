@@ -1,10 +1,12 @@
 ---
 id: "Eriksson2005_PLUSS"
 title: "PLUSS"
-longtitle: "The PLUSS approach"
-description: "The PLUSS approach (Product Line Use case modeling for Systems and Software engineering) was developed to handle the complexities of software-intensive systems with extremely long lifespans (e.g., 30+ years in the defense industry). It refined the integration of feature models with use case-driven development. Historically, it builds on FeatuRSEB and the Rational Unified Process (RUP), but introduces a more rigorous method for tracing variability from high-level features down to UML use case realizations. It treats the feature model as the 'choice-master' that coordinates variation points across all other technical models."
-concepts: ["Product Line Use Cases (PLUC)", "Use Case Realization variability", "Feature-to-Model Traceability", "Long-lived systems engineering", "Variation Point modeling in UML"]
-hierarchy: ["Software Product Lines"]
-parents: [Griss1998_FeatuRSEB]
+longtitle: "PLUSS: domain modeling with features, use cases and use case realizations"
+description: "Combines feature models with use cases and their realizations to model a whole product family in systems and software engineering. The authors compare it in an industrial context with modeling according to the guidelines of the Rational Unified Process, and conclude that PLUSS performs better."
+concepts: ["Product line use case modeling", "Use case realization", "Feature model as overview of the family"]
+hierarchy: ["Fundamentals", "FODA extensions"]
+parents: ["Griss1998_FeatuRSEB", "Czarnecki2004_StagedConfiguration"]
+openalex: "W1849935949"
+evidence: "summary"
+reviewed: false
 ---
-Additional content, definitions of concepts, internal notes,...

@@ -2,9 +2,10 @@
 id: "Lubars1988_ROSE"
 title: "ROSE"
 longtitle: "The ROSE reuse system"
-description: "Wide-spectrum support for software reusability.The ROSE tool supported 'feature-based selection' of components. Feature-orientation can be traced back to the ROSE tool and the KAPTUR system."
+description: "The ROSE system supported the \"feature-based selection\" of reusable components. Czarnecki et al. (2012) trace feature orientation back to ROSE and KAPTUR, before FODA."
 concepts: ["Feature-based selection of components"]
 hierarchy: ["Fundamentals", "Feature model's origins"]
 parents: []
+evidence: "metadata"
+reviewed: false
 ---
-Contenido adicional... Aquí puedes escribir notas internas que no se verán en el JSON, o el cuerpo del post si decides ampliar la web en el futuro.

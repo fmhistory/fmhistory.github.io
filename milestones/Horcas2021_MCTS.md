@@ -1,12 +1,16 @@
 ---
 id: "Horcas2021_MCTS"
 title: "MCTS for AAFM"
-longtitle: "Monte Carlo Tree Search for Feature Model Analyses: a General Framework for Decision-Making"
-description: "This work introduces the first general framework applying Monte Carlo Tree Search (MCTS) to the Automated Analysis of Feature Models (AAFM). It represents a significant shift from traditional deterministic approaches (like SAT or CSP solvers) toward simulation-based methods. By modeling feature model analysis as a sequential decision-making process, the framework allows for efficient exploration of colossal configuration spaces, providing a scalable alternative for problems such as finding defective configurations, reverse engineering, and performance optimization."
-concepts: ["Monte Carlo Tree Search (MCTS)"]
+longtitle: "Monte Carlo tree search for feature model analyses"
+description: "Proposes a conceptual framework that formulates feature model analyses as sequential decision problems and solves them by simulation, for configuration spaces that cannot be explored exhaustively. It is applied to problems such as finding defective configurations, reverse engineering feature models or optimising performance. The journal version (2023) consolidates the framework."
+concepts: ["Monte Carlo tree search (MCTS)", "Analysis as sequential decision-making", "Markov decision process"]
 hierarchy: ["Automated Analysis", "Search-based and Simulation Methods"]
-parents: ["Benavides2010_AAFM20yearsSLR"]
+parents: ["Benavides2010_AAFM20yearsSLR", "Heradio2019_StatisticalAnalysisVM"]
 awards: ["🏆Best Research Paper Award"]
+openalex: "W3198671970"
+evidence: "abstract"
+reviewed: false
 ---
 
-This publication is a cornerstone in the intersection of Artificial Intelligence (specifically reinforcement learning-related search algorithms) and Software Product Lines. It demonstrates how simulation-based methods can handle the scalability issues inherent in modern, large-scale configurable systems. The framework's flexibility is showcased through its application to diverse tasks, from defect detection to the generation of optimal configurations based on non-functional properties.
+### Related works merged into this milestone
+* A Monte Carlo tree search conceptual framework for feature model analyses (2023). https://doi.org/10.1016/j.jss.2022.111551

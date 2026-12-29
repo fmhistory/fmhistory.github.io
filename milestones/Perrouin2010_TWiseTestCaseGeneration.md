@@ -1,11 +1,19 @@
 ---
 id: "Perrouin2010_TWiseTestCaseGeneration"
 title: "T-wise Testing"
-longtitle: "T-wise Test Case Generation"
-description: "A foundational work in the testing and quality assurance of Software Product Lines (SPLs). Given the combinatorial explosion problem—where an SPL can have thousands or millions of valid products—exhaustive testing is infeasible. This work popularized the use of T-wise combinatorial testing as a practical and effective strategy for SPL validation. T-wise testing generates a small, representative subset of products that guarantees coverage of all possible interactions between T features. The historical importance of the paper lies in addressing the scalability and automation challenges of this method. It proposes and implements a toolset that uses the Alloy constraint solver to automatically generate T-wise test cases from Feature Models, and, critically, introduces strategies to split large T-wise combinations into solvable subsets to overcome the memory and time limitations of SAT solvers (\"all-at-once\" failure)."
-concepts: ["T-wise Combinatorial Testing for SPLs", "Alloy-Based Test Generation", "Scalability Strategies", "Metrics for Evaluation"]
-hierarchy: ["Software Product Lines", "Testing"]
-parents: []
-awards: ["🏆Most Influential Paper Award at SPLC 2024"]
+longtitle: "Scalable t-wise test case generation for product lines"
+description: "Generates from the feature model a small set of products that covers all the possible interactions among t features. It addresses the main obstacle, that solvers fail when all combinations are processed at once, with strategies that split them into solvable subsets, and defines metrics to compare them. It brought t-wise testing to product lines and showed scalability as its central problem."
+concepts: ["T-wise testing of product lines", "Divide-and-compose strategy", "Alloy"]
+hierarchy: ["Testing and Sampling", "Sampling"]
+parents: ["Cohen2008_ConstrainedCIT", "Kuhn2004_FaultInteractions"]
+awards: ["🏆SPLC Most Influential Paper Award 2024"]
+openalex: "W2172225938"
+evidence: "abstract"
+reviewed: false
 ---
-Contenido adicional... Aquí puedes escribir notas internas que no se verán en el JSON, o el cuerpo del post si decides ampliar la web en el futuro.
+
+### Related works merged into this milestone
+* Automated Incremental Pairwise Testing of Software Product Lines (2010). https://doi.org/10.1007/978-3-642-15579-6_14
+* MoSo-PoLiTe: tool support for pairwise and model-based software product line testing (2011). https://doi.org/10.1145/1944892.1944901
+* PACOGEN: Automatic Generation of Pairwise Test Configurations from Feature Models (2011). https://doi.org/10.1109/issre.2011.31
+* Pairwise testing for software product lines: comparison of two approaches (2012). https://doi.org/10.1007/s11219-011-9160-9

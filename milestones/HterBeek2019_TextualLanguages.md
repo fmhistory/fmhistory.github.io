@@ -1,9 +1,12 @@
 ---
 id: "HterBeek2019_TextualLanguages"
-title: "TVL Survey"
-longtitle: "Textual Variability Modeling Languages: An Overview and Considerations"
-description: "This milestone provides a comprehensive survey of the fragmented landscape of textual variability languages (TVLs). By identifying and analyzing over 90 different languages used in research and industry, the authors highlighted a significant lack of standardization and interoperability. This work served as the empirical evidence needed to convince the community that 'yet another language' was not the solution, but rather a unified, common language was required to prevent further divergence in the field."
-concepts: ["Textual Variability Languages (TVL)", "Language fragmentation", "Interoperability gaps", "Language classification", "Survey of notations"]
-hierarchy: ["Variability modeling", "Textual Variability Languages"]
-parents: []
+title: "Textual Languages Overview"
+longtitle: "Textual variability modeling languages: an overview and considerations"
+description: "Updates the characterisation of the textual variability modeling languages of the state of the art, and discusses concerns, opportunities and challenges for designing future ones. Presented at the first MODEVAR workshop, it was part of the ground on which UVL was discussed."
+concepts: ["Textual variability modeling language", "Language capabilities", "Design considerations"]
+hierarchy: ["Variability Modeling", "Textual Variability Languages"]
+parents: ["Eichelberger2013_TextualAnalysis", "Classen2011_TVL"]
+openalex: "W2969172434"
+evidence: "abstract"
+reviewed: false
 ---

@@ -1,10 +1,15 @@
 ---
 id: "Raatikainen2019_SPLVMTertiaryStudy"
 title: "Tertiary Study"
-longtitle: "Software product lines and variability modeling: A tertiary study"
-description: "This Tertiary Study is a crucial historical reference for the SPL and FM community. A tertiary study analyzes and synthesizes the results of multiple systematic reviews and mapping studies. Its historical importance is that it summarized the state of research across the entire variability domain by synthesizing 86 existing reviews. The study characterized the landscape of existing systematic reviews, assessed their quality, and provided a multi-dimensional classification of variability models based on the development artifacts they cover (e.g., requirements, architecture, code). Crucially, this work confirmed the dominance of Feature Models across the lifecycle while identifying that research efforts were unevenly distributed, with a significant gap remaining in variability realization/implementation (i.e., the techniques for turning the models into actual code)."
-concepts: ["Tertiary Study", "Variability Model Classification"]
-hierarchy: ["Variability Modeling"]
-parents: []
+longtitle: "Software product lines and variability modeling: a tertiary study"
+description: "Analyses 86 systematic reviews on product lines and variability. The reviews cover the field broadly except for variability realization, and describe numerous variability models for different development artefacts, but the evidence is insufficient and immature. It is a critical look at how the field builds its own knowledge."
+concepts: ["Tertiary study", "Quality of the evidence"]
+hierarchy: ["Variability Modeling", "Empirical studies and surveys"]
+parents: ["Chen2009_VMSLR"]
+openalex: "W2907083496"
+evidence: "abstract"
+reviewed: false
 ---
-Contenido adicional... Aquí puedes escribir notas internas que no se verán en el JSON, o el cuerpo del post si decides ampliar la web en el futuro.
+
+### Related works merged into this milestone
+* Systematic Studies in Software Product Lines: A Tertiary Study (2017). https://doi.org/10.1145/3106195.3106212

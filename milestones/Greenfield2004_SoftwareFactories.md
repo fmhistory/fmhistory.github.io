@@ -1,10 +1,12 @@
 ---
 id: "Greenfield2004_SoftwareFactories"
 title: "Software Factories"
-longtitle: "Software Factories: Assembling Applications with Patterns, Models, Frameworks, and Tools"
-description: "This work focuses on the assembly of applications using patterns, models, frameworks, and tools."
-concepts: ["Software factories"]
-hierarchy: ["Software Product Lines"]
-parents: [Clements2001_SPLPracticesAndPatterns,Tseng2001_MassCustomization]
+longtitle: "Software factories: patterns, models, frameworks, and tools"
+description: "Proposes to industrialise software development by configuring tools, processes and contents to build families of similar applications. It integrates product lines with patterns, frameworks and domain-specific languages, and connects the field with model-driven development."
+concepts: ["Software factory", "Domain-specific language", "Model-driven development"]
+hierarchy: ["Software Product Lines", "Foundations"]
+parents: ["Clements2001_SPLPracticesAndPatterns", "Czarnecki2000_GenerativeProgramming"]
+openalex: "W2061659496"
+evidence: "metadata"
+reviewed: false
 ---
-Contenido adicional... Aquí puedes escribir notas internas que no se verán en el JSON, o el cuerpo del post si decides ampliar la web en el futuro.

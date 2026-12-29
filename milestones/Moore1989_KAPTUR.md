@@ -1,10 +1,11 @@
 ---
 id: "Moore1989_KAPTUR"
 title: "KAPTUR"
-longtitle: "The KAPTUR system"
-description: "The KAPTUR Environment: An Operations Concept. The KAPTUR system used 'distinctive features' to distinguish systems within a domain. Feature-orientation can be traced back to the ROSE tool and the KAPTUR system."
-concepts: ["Distinctive features"]
+longtitle: "The KAPTUR environment"
+description: "Operations concept of an environment for reuse prepared for the NASA Goddard Space Flight Center. KAPTUR used \"distinctive features\" to distinguish the systems of a domain. Czarnecki et al. (2012) trace feature orientation back to ROSE and KAPTUR, before FODA."
+concepts: ["Distinctive feature"]
 hierarchy: ["Fundamentals", "Feature model's origins"]
 parents: []
+evidence: "metadata"
+reviewed: false
 ---
-Contenido adicional... Aquí puedes escribir notas internas que no se verán en el JSON, o el cuerpo del post si decides ampliar la web en el futuro.

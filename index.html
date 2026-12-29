@@ -15,6 +15,22 @@
     <h1 class="text-center">Feature Models: Historical Perspective</h1>
     <svg id="timeline"></svg>
 
+    <!-- Story selector -->
+    <div id="story-bar">
+        <div class="d-flex align-items-center flex-wrap gap-2">
+            <label for="story-select" class="fw-bold mb-0">Story</label>
+            <select id="story-select" class="form-select form-select-sm w-auto">
+                <option value="">All milestones</option>
+            </select>
+            <span id="story-steps" class="d-flex align-items-center gap-2" hidden>
+                <button type="button" class="btn btn-sm btn-outline-dark" id="story-prev" aria-label="Previous milestone">◀</button>
+                <button type="button" class="btn btn-sm btn-outline-dark" id="story-next" aria-label="Next milestone">▶</button>
+                <button type="button" class="btn btn-sm btn-link p-0 text-start" id="story-step"></button>
+            </span>
+        </div>
+        <p id="story-text" class="small mb-0 mt-1" hidden></p>
+    </div>
+
     <!-- Footer -->
     <footer class="bg-dark text-white text-center py-3 mt-4">
         &copy; 2025 Universidad de Málaga, Universidad de Sevilla. All rights reserved.
